@@ -16,7 +16,7 @@ def get_manifest():
 
 
 def resolve_document_path(entry):
-    path = Path(entry["source_path"])
+    path = Path(entry["source_path"].replace("\\", "/"))
     if not path.is_absolute():
         path = ROOT / path
     return path

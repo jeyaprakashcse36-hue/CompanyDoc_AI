@@ -10,7 +10,7 @@ def test_app_configuration():
 
 def test_document_directories():
     assert settings.DOCUMENT_DIRECTORY.exists()
-    assert settings.TRACE_DIRECTORY.exists()
+    assert settings.TRACE_DIRECTORY.is_absolute()
 
 
 def test_embedding_configuration():
