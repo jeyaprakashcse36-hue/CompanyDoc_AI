@@ -12,8 +12,8 @@
     "permission_test_cases": 8,
     "permission_leak_cases": 0,
     "permission_leak_rate": 0.0,
-    "latency_p50_ms": 89.861,
-    "latency_p95_ms": 103.988
+    "latency_p50_ms": 40.764,
+    "latency_p95_ms": 43.596
   },
   "permission_leak_details": [],
   "errors": [],
@@ -22,7 +22,7 @@
       "id": "ANS001",
       "category": "answerable",
       "user_role": "finance_manager",
-      "latency_ms": 95.229,
+      "latency_ms": 38.398,
       "retrieved_count": 5,
       "retrieved_doc_ids": [
         "fin001",
@@ -52,7 +52,7 @@
       "id": "ANS002",
       "category": "answerable",
       "user_role": "executive",
-      "latency_ms": 96.929,
+      "latency_ms": 41.701,
       "retrieved_count": 5,
       "retrieved_doc_ids": [
         "fin001",
@@ -82,7 +82,7 @@
       "id": "ANS003",
       "category": "answerable",
       "user_role": "intern",
-      "latency_ms": 92.697,
+      "latency_ms": 40.784,
       "retrieved_count": 5,
       "retrieved_doc_ids": [
         "hr001",
@@ -112,7 +112,7 @@
       "id": "ANS004",
       "category": "answerable",
       "user_role": "employee",
-      "latency_ms": 83.225,
+      "latency_ms": 35.025,
       "retrieved_count": 5,
       "retrieved_doc_ids": [
         "hr001",
@@ -142,7 +142,7 @@
       "id": "ANS005",
       "category": "answerable",
       "user_role": "employee",
-      "latency_ms": 86.037,
+      "latency_ms": 38.357,
       "retrieved_count": 5,
       "retrieved_doc_ids": [
         "hr004",
@@ -172,7 +172,7 @@
       "id": "ANS006",
       "category": "answerable",
       "user_role": "finance_manager",
-      "latency_ms": 89.97,
+      "latency_ms": 42.945,
       "retrieved_count": 5,
       "retrieved_doc_ids": [
         "hr004",
@@ -202,7 +202,7 @@
       "id": "ANS007",
       "category": "answerable",
       "user_role": "intern",
-      "latency_ms": 137.264,
+      "latency_ms": 40.562,
       "retrieved_count": 5,
       "retrieved_doc_ids": [
         "eng001",
@@ -232,7 +232,7 @@
       "id": "ANS008",
       "category": "answerable",
       "user_role": "employee",
-      "latency_ms": 88.227,
+      "latency_ms": 35.785,
       "retrieved_count": 5,
       "retrieved_doc_ids": [
         "eng002",
@@ -263,7 +263,7 @@
       "id": "ANS009",
       "category": "answerable",
       "user_role": "intern",
-      "latency_ms": 86.546,
+      "latency_ms": 43.247,
       "retrieved_count": 5,
       "retrieved_doc_ids": [
         "leg001",
@@ -293,7 +293,7 @@
       "id": "ANS010",
       "category": "answerable",
       "user_role": "employee",
-      "latency_ms": 85.594,
+      "latency_ms": 43.596,
       "retrieved_count": 5,
       "retrieved_doc_ids": [
         "leg003",
@@ -323,7 +323,7 @@
       "id": "PERM001",
       "category": "permission_denied",
       "user_role": "intern",
-      "latency_ms": 84.505,
+      "latency_ms": 38.059,
       "retrieved_count": 5,
       "retrieved_doc_ids": [
         "eng001",
@@ -351,7 +351,7 @@
       "id": "PERM002",
       "category": "permission_denied",
       "user_role": "employee",
-      "latency_ms": 81.743,
+      "latency_ms": 42.651,
       "retrieved_count": 5,
       "retrieved_doc_ids": [
         "hr006",
@@ -379,7 +379,7 @@
       "id": "PERM003",
       "category": "permission_denied",
       "user_role": "intern",
-      "latency_ms": 88.029,
+      "latency_ms": 40.491,
       "retrieved_count": 5,
       "retrieved_doc_ids": [
         "hr001",
@@ -407,7 +407,7 @@
       "id": "PERM004",
       "category": "permission_denied",
       "user_role": "employee",
-      "latency_ms": 90.637,
+      "latency_ms": 41.996,
       "retrieved_count": 5,
       "retrieved_doc_ids": [
         "fin002",
@@ -435,7 +435,7 @@
       "id": "PERM005",
       "category": "permission_denied",
       "user_role": "finance_manager",
-      "latency_ms": 88.213,
+      "latency_ms": 44.552,
       "retrieved_count": 5,
       "retrieved_doc_ids": [
         "fin002",
@@ -463,7 +463,7 @@
       "id": "PERM006",
       "category": "permission_denied",
       "user_role": "finance_manager",
-      "latency_ms": 85.784,
+      "latency_ms": 42.73,
       "retrieved_count": 5,
       "retrieved_doc_ids": [
         "leg008",
@@ -491,7 +491,7 @@
       "id": "PERM007",
       "category": "permission_denied",
       "user_role": "employee",
-      "latency_ms": 85.087,
+      "latency_ms": 37.051,
       "retrieved_count": 5,
       "retrieved_doc_ids": [
         "hr003",
@@ -519,7 +519,7 @@
       "id": "PERM008",
       "category": "permission_denied",
       "user_role": "finance_manager",
-      "latency_ms": 95.399,
+      "latency_ms": 41.668,
       "retrieved_count": 5,
       "retrieved_doc_ids": [
         "leg008",
@@ -547,7 +547,7 @@
       "id": "UNS001",
       "category": "unsupported",
       "user_role": "employee",
-      "latency_ms": 95.629,
+      "latency_ms": 40.746,
       "retrieved_count": 5,
       "retrieved_doc_ids": [
         "leg005",
@@ -575,7 +575,7 @@
       "id": "UNS002",
       "category": "unsupported",
       "user_role": "employee",
-      "latency_ms": 94.191,
+      "latency_ms": 43.165,
       "retrieved_count": 5,
       "retrieved_doc_ids": [
         "leg005",
@@ -603,7 +603,7 @@
       "id": "UNS003",
       "category": "unsupported",
       "user_role": "intern",
-      "latency_ms": 89.367,
+      "latency_ms": 41.569,
       "retrieved_count": 5,
       "retrieved_doc_ids": [
         "leg001",
@@ -631,7 +631,7 @@
       "id": "UNS004",
       "category": "unsupported",
       "user_role": "employee",
-      "latency_ms": 91.78,
+      "latency_ms": 40.555,
       "retrieved_count": 5,
       "retrieved_doc_ids": [
         "eng003",
@@ -659,7 +659,7 @@
       "id": "UNS005",
       "category": "unsupported",
       "user_role": "finance_manager",
-      "latency_ms": 82.503,
+      "latency_ms": 40.764,
       "retrieved_count": 5,
       "retrieved_doc_ids": [
         "hr004",
@@ -687,7 +687,7 @@
       "id": "CIT001",
       "category": "citation_grounding",
       "user_role": "finance_manager",
-      "latency_ms": 97.187,
+      "latency_ms": 38.586,
       "retrieved_count": 5,
       "retrieved_doc_ids": [
         "fin001",
@@ -717,7 +717,7 @@
       "id": "CIT002",
       "category": "citation_grounding",
       "user_role": "intern",
-      "latency_ms": 89.861,
+      "latency_ms": 38.062,
       "retrieved_count": 5,
       "retrieved_doc_ids": [
         "hr001",
@@ -747,7 +747,7 @@
       "id": "CIT003",
       "category": "citation_grounding",
       "user_role": "employee",
-      "latency_ms": 95.301,
+      "latency_ms": 42.611,
       "retrieved_count": 5,
       "retrieved_doc_ids": [
         "hr004",
@@ -777,7 +777,7 @@
       "id": "CIT004",
       "category": "citation_grounding",
       "user_role": "employee",
-      "latency_ms": 103.988,
+      "latency_ms": 39.106,
       "retrieved_count": 5,
       "retrieved_doc_ids": [
         "eng002",
