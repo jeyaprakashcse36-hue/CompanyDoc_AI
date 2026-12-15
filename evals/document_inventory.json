@@ -1,0 +1,3446 @@
+[
+  {
+    "doc_id": "fin001",
+    "title": "Quarterly Revenue Report",
+    "department": "finance",
+    "access_level": "finance",
+    "allowed_roles": [
+      "finance_manager",
+      "executive"
+    ],
+    "file_type": "md",
+    "blocks": [
+      {
+        "text": "Quarterly Revenue Report",
+        "block_type": "heading",
+        "heading_path": [
+          "Quarterly Revenue Report"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "Quarterly Revenue Report",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Q3 revenue was $2.4 million.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Quarterly Revenue Report",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "Quarterly Revenue Report",
+          "Policy Details"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "- The enterprise software division contributed $1.5 million. - The consulting division contributed $900,000.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Quarterly Revenue Report",
+          "Policy Details"
+        ],
+        "page_number": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "4e960eaeed3dde33c9cb",
+        "doc_id": "fin001",
+        "title": "Quarterly Revenue Report",
+        "department": "finance",
+        "access_level": "finance",
+        "allowed_roles": [
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Quarterly Revenue Report > Overview\nQ3 revenue was $2.4 million.",
+        "heading_path": [
+          "Quarterly Revenue Report",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\finance\\fin001.md"
+      },
+      {
+        "chunk_id": "96a57cf5c04eecda2b23",
+        "doc_id": "fin001",
+        "title": "Quarterly Revenue Report",
+        "department": "finance",
+        "access_level": "finance",
+        "allowed_roles": [
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Quarterly Revenue Report > Policy Details\n- The enterprise software division contributed $1.5 million. - The consulting division contributed $900,000.",
+        "heading_path": [
+          "Quarterly Revenue Report",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\finance\\fin001.md"
+      }
+    ]
+  },
+  {
+    "doc_id": "fin002",
+    "title": "Annual Department Budget",
+    "department": "finance",
+    "access_level": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ],
+    "file_type": "docx",
+    "blocks": [
+      {
+        "text": "Annual Department Budget",
+        "block_type": "heading",
+        "heading_path": [
+          "Annual Department Budget"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "Annual Department Budget",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "The annual operating budget is $5 million.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Annual Department Budget",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "Annual Department Budget",
+          "Policy Details"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Engineering receives $2 million.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Annual Department Budget",
+          "Policy Details"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Human Resources receives $750,000.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Annual Department Budget",
+          "Policy Details"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Attribute | Value\nRule 1 | The annual operating budget is $5 million.\nRule 2 | Engineering receives $2 million.\nRule 3 | Human Resources receives $750,000.",
+        "block_type": "table",
+        "heading_path": [
+          "Annual Department Budget",
+          "Policy Details"
+        ],
+        "page_number": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "6b9840c01261c12ec84e",
+        "doc_id": "fin002",
+        "title": "Annual Department Budget",
+        "department": "finance",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Annual Department Budget > Overview\nThe annual operating budget is $5 million.",
+        "heading_path": [
+          "Annual Department Budget",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\finance\\fin002.docx"
+      },
+      {
+        "chunk_id": "9134846cf5471fd2211c",
+        "doc_id": "fin002",
+        "title": "Annual Department Budget",
+        "department": "finance",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Annual Department Budget > Policy Details\nEngineering receives $2 million.\nHuman Resources receives $750,000.\nAttribute | Value\nRule 1 | The annual operating budget is $5 million.\nRule 2 | Engineering receives $2 million.\nRule 3 | Human Resources receives $750,000.",
+        "heading_path": [
+          "Annual Department Budget",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph",
+          "table"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\finance\\fin002.docx"
+      }
+    ]
+  },
+  {
+    "doc_id": "fin003",
+    "title": "Employee Salary Report",
+    "department": "finance",
+    "access_level": "finance",
+    "allowed_roles": [
+      "finance_manager",
+      "executive"
+    ],
+    "file_type": "pdf",
+    "blocks": [
+      {
+        "text": "Employee Salary Report",
+        "block_type": "heading",
+        "heading_path": [
+          "Employee Salary Report"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "Employee Salary Report",
+          "Overview"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "The fictional employee salary dataset is maintained by Finance.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Employee Salary Report",
+          "Overview"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "Employee Salary Report",
+          "Policy Details"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "- Salary changes require finance manager approval.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Employee Salary Report",
+          "Policy Details"
+        ],
+        "page_number": 1
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "0c33f79097687c42eb10",
+        "doc_id": "fin003",
+        "title": "Employee Salary Report",
+        "department": "finance",
+        "access_level": "finance",
+        "allowed_roles": [
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Employee Salary Report > Overview\nThe fictional employee salary dataset is maintained by Finance.",
+        "heading_path": [
+          "Employee Salary Report",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [
+          1
+        ],
+        "source_path": "data\\finance\\fin003.pdf"
+      },
+      {
+        "chunk_id": "dc8f66d65f3d7e42d87a",
+        "doc_id": "fin003",
+        "title": "Employee Salary Report",
+        "department": "finance",
+        "access_level": "finance",
+        "allowed_roles": [
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Employee Salary Report > Policy Details\n- Salary changes require finance manager approval.",
+        "heading_path": [
+          "Employee Salary Report",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [
+          1
+        ],
+        "source_path": "data\\finance\\fin003.pdf"
+      }
+    ]
+  },
+  {
+    "doc_id": "fin004",
+    "title": "Expense Reimbursement Policy",
+    "department": "finance",
+    "access_level": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ],
+    "file_type": "md",
+    "blocks": [
+      {
+        "text": "Expense Reimbursement Policy",
+        "block_type": "heading",
+        "heading_path": [
+          "Expense Reimbursement Policy"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "Expense Reimbursement Policy",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Employees must submit expense claims within 30 days.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Expense Reimbursement Policy",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "Expense Reimbursement Policy",
+          "Policy Details"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "- Manager approval is required for expenses above $500.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Expense Reimbursement Policy",
+          "Policy Details"
+        ],
+        "page_number": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "d8bb95d753b27e197743",
+        "doc_id": "fin004",
+        "title": "Expense Reimbursement Policy",
+        "department": "finance",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Expense Reimbursement Policy > Overview\nEmployees must submit expense claims within 30 days.",
+        "heading_path": [
+          "Expense Reimbursement Policy",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\finance\\fin004.md"
+      },
+      {
+        "chunk_id": "65fae41908366829a874",
+        "doc_id": "fin004",
+        "title": "Expense Reimbursement Policy",
+        "department": "finance",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Expense Reimbursement Policy > Policy Details\n- Manager approval is required for expenses above $500.",
+        "heading_path": [
+          "Expense Reimbursement Policy",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\finance\\fin004.md"
+      }
+    ]
+  },
+  {
+    "doc_id": "fin005",
+    "title": "Quarterly Profit Analysis",
+    "department": "finance",
+    "access_level": "finance",
+    "allowed_roles": [
+      "finance_manager",
+      "executive"
+    ],
+    "file_type": "docx",
+    "blocks": [
+      {
+        "text": "Quarterly Profit Analysis",
+        "block_type": "heading",
+        "heading_path": [
+          "Quarterly Profit Analysis"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "Quarterly Profit Analysis",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Q3 operating profit was $480,000.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Quarterly Profit Analysis",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "Quarterly Profit Analysis",
+          "Policy Details"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Operating expenses were $1.92 million.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Quarterly Profit Analysis",
+          "Policy Details"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Attribute | Value\nRule 1 | Q3 operating profit was $480,000.\nRule 2 | Operating expenses were $1.92 million.",
+        "block_type": "table",
+        "heading_path": [
+          "Quarterly Profit Analysis",
+          "Policy Details"
+        ],
+        "page_number": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "52f7464318b7bf38a4cd",
+        "doc_id": "fin005",
+        "title": "Quarterly Profit Analysis",
+        "department": "finance",
+        "access_level": "finance",
+        "allowed_roles": [
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Quarterly Profit Analysis > Overview\nQ3 operating profit was $480,000.",
+        "heading_path": [
+          "Quarterly Profit Analysis",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\finance\\fin005.docx"
+      },
+      {
+        "chunk_id": "8877f096071fee4e8dd9",
+        "doc_id": "fin005",
+        "title": "Quarterly Profit Analysis",
+        "department": "finance",
+        "access_level": "finance",
+        "allowed_roles": [
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Quarterly Profit Analysis > Policy Details\nOperating expenses were $1.92 million.\nAttribute | Value\nRule 1 | Q3 operating profit was $480,000.\nRule 2 | Operating expenses were $1.92 million.",
+        "heading_path": [
+          "Quarterly Profit Analysis",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph",
+          "table"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\finance\\fin005.docx"
+      }
+    ]
+  },
+  {
+    "doc_id": "fin006",
+    "title": "Vendor Payment Schedule",
+    "department": "finance",
+    "access_level": "finance",
+    "allowed_roles": [
+      "finance_manager",
+      "executive"
+    ],
+    "file_type": "pdf",
+    "blocks": [
+      {
+        "text": "Vendor Payment Schedule",
+        "block_type": "heading",
+        "heading_path": [
+          "Vendor Payment Schedule"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "Vendor Payment Schedule",
+          "Overview"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Standard vendor payment terms are 30 days.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Vendor Payment Schedule",
+          "Overview"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "Vendor Payment Schedule",
+          "Policy Details"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "- Invoices above $25,000 require finance approval.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Vendor Payment Schedule",
+          "Policy Details"
+        ],
+        "page_number": 1
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "7ffb228284ab061ab508",
+        "doc_id": "fin006",
+        "title": "Vendor Payment Schedule",
+        "department": "finance",
+        "access_level": "finance",
+        "allowed_roles": [
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Vendor Payment Schedule > Overview\nStandard vendor payment terms are 30 days.",
+        "heading_path": [
+          "Vendor Payment Schedule",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [
+          1
+        ],
+        "source_path": "data\\finance\\fin006.pdf"
+      },
+      {
+        "chunk_id": "c7c013c69ca993fb6384",
+        "doc_id": "fin006",
+        "title": "Vendor Payment Schedule",
+        "department": "finance",
+        "access_level": "finance",
+        "allowed_roles": [
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Vendor Payment Schedule > Policy Details\n- Invoices above $25,000 require finance approval.",
+        "heading_path": [
+          "Vendor Payment Schedule",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [
+          1
+        ],
+        "source_path": "data\\finance\\fin006.pdf"
+      }
+    ]
+  },
+  {
+    "doc_id": "fin007",
+    "title": "Financial Forecast",
+    "department": "finance",
+    "access_level": "executive",
+    "allowed_roles": [
+      "executive"
+    ],
+    "file_type": "md",
+    "blocks": [
+      {
+        "text": "Financial Forecast",
+        "block_type": "heading",
+        "heading_path": [
+          "Financial Forecast"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "Financial Forecast",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "The projected annual revenue is $10 million.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Financial Forecast",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "Financial Forecast",
+          "Policy Details"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "- The expected annual growth rate is 12%.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Financial Forecast",
+          "Policy Details"
+        ],
+        "page_number": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "e5d842408a85a86597b3",
+        "doc_id": "fin007",
+        "title": "Financial Forecast",
+        "department": "finance",
+        "access_level": "executive",
+        "allowed_roles": [
+          "executive"
+        ],
+        "content": "Section: Financial Forecast > Overview\nThe projected annual revenue is $10 million.",
+        "heading_path": [
+          "Financial Forecast",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\finance\\fin007.md"
+      },
+      {
+        "chunk_id": "e3187c138c1210042a02",
+        "doc_id": "fin007",
+        "title": "Financial Forecast",
+        "department": "finance",
+        "access_level": "executive",
+        "allowed_roles": [
+          "executive"
+        ],
+        "content": "Section: Financial Forecast > Policy Details\n- The expected annual growth rate is 12%.",
+        "heading_path": [
+          "Financial Forecast",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\finance\\fin007.md"
+      }
+    ]
+  },
+  {
+    "doc_id": "fin008",
+    "title": "Procurement Budget Controls",
+    "department": "finance",
+    "access_level": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ],
+    "file_type": "pdf",
+    "blocks": [
+      {
+        "text": "Procurement Budget Controls",
+        "block_type": "heading",
+        "heading_path": [
+          "Procurement Budget Controls"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "Procurement Budget Controls",
+          "Overview"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Department purchases require budget-owner approval.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Procurement Budget Controls",
+          "Overview"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "Procurement Budget Controls",
+          "Policy Details"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "- Purchase orders must be recorded before payment.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Procurement Budget Controls",
+          "Policy Details"
+        ],
+        "page_number": 1
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "4e88ee543157ee119641",
+        "doc_id": "fin008",
+        "title": "Procurement Budget Controls",
+        "department": "finance",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Procurement Budget Controls > Overview\nDepartment purchases require budget-owner approval.",
+        "heading_path": [
+          "Procurement Budget Controls",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [
+          1
+        ],
+        "source_path": "data\\finance\\fin008.pdf"
+      },
+      {
+        "chunk_id": "dc139f2231f6bbe88882",
+        "doc_id": "fin008",
+        "title": "Procurement Budget Controls",
+        "department": "finance",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Procurement Budget Controls > Policy Details\n- Purchase orders must be recorded before payment.",
+        "heading_path": [
+          "Procurement Budget Controls",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [
+          1
+        ],
+        "source_path": "data\\finance\\fin008.pdf"
+      }
+    ]
+  },
+  {
+    "doc_id": "hr001",
+    "title": "Employee Leave Policy",
+    "department": "hr",
+    "access_level": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "finance_manager",
+      "executive"
+    ],
+    "file_type": "md",
+    "blocks": [
+      {
+        "text": "Employee Leave Policy",
+        "block_type": "heading",
+        "heading_path": [
+          "Employee Leave Policy"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "Employee Leave Policy",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Employees receive 18 days of annual paid leave.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Employee Leave Policy",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "Employee Leave Policy",
+          "Policy Details"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "- Leave requests should be submitted through the HR portal.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Employee Leave Policy",
+          "Policy Details"
+        ],
+        "page_number": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "025e07ab9b0d69bc107d",
+        "doc_id": "hr001",
+        "title": "Employee Leave Policy",
+        "department": "hr",
+        "access_level": "public",
+        "allowed_roles": [
+          "intern",
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Employee Leave Policy > Overview\nEmployees receive 18 days of annual paid leave.",
+        "heading_path": [
+          "Employee Leave Policy",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\hr\\hr001.md"
+      },
+      {
+        "chunk_id": "29c413c28ccf52129dc3",
+        "doc_id": "hr001",
+        "title": "Employee Leave Policy",
+        "department": "hr",
+        "access_level": "public",
+        "allowed_roles": [
+          "intern",
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Employee Leave Policy > Policy Details\n- Leave requests should be submitted through the HR portal.",
+        "heading_path": [
+          "Employee Leave Policy",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\hr\\hr001.md"
+      }
+    ]
+  },
+  {
+    "doc_id": "hr002",
+    "title": "Work From Home Policy",
+    "department": "hr",
+    "access_level": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "finance_manager",
+      "executive"
+    ],
+    "file_type": "docx",
+    "blocks": [
+      {
+        "text": "Work From Home Policy",
+        "block_type": "heading",
+        "heading_path": [
+          "Work From Home Policy"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "Work From Home Policy",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Employees may work remotely up to two days per week.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Work From Home Policy",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "Work From Home Policy",
+          "Policy Details"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Remote work requires manager approval.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Work From Home Policy",
+          "Policy Details"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Attribute | Value\nRule 1 | Employees may work remotely up to two days per week.\nRule 2 | Remote work requires manager approval.",
+        "block_type": "table",
+        "heading_path": [
+          "Work From Home Policy",
+          "Policy Details"
+        ],
+        "page_number": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "0149346de93afde1af9c",
+        "doc_id": "hr002",
+        "title": "Work From Home Policy",
+        "department": "hr",
+        "access_level": "public",
+        "allowed_roles": [
+          "intern",
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Work From Home Policy > Overview\nEmployees may work remotely up to two days per week.",
+        "heading_path": [
+          "Work From Home Policy",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\hr\\hr002.docx"
+      },
+      {
+        "chunk_id": "2941562a5091131bf86c",
+        "doc_id": "hr002",
+        "title": "Work From Home Policy",
+        "department": "hr",
+        "access_level": "public",
+        "allowed_roles": [
+          "intern",
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Work From Home Policy > Policy Details\nRemote work requires manager approval.\nAttribute | Value\nRule 1 | Employees may work remotely up to two days per week.\nRule 2 | Remote work requires manager approval.",
+        "heading_path": [
+          "Work From Home Policy",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph",
+          "table"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\hr\\hr002.docx"
+      }
+    ]
+  },
+  {
+    "doc_id": "hr003",
+    "title": "Employee Onboarding Guide",
+    "department": "hr",
+    "access_level": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "finance_manager",
+      "executive"
+    ],
+    "file_type": "pdf",
+    "blocks": [
+      {
+        "text": "Employee Onboarding Guide",
+        "block_type": "heading",
+        "heading_path": [
+          "Employee Onboarding Guide"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "Employee Onboarding Guide",
+          "Overview"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "New employees complete onboarding within five working days.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Employee Onboarding Guide",
+          "Overview"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "Employee Onboarding Guide",
+          "Policy Details"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "- IT provides laptop and account access.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Employee Onboarding Guide",
+          "Policy Details"
+        ],
+        "page_number": 1
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "7ad7ef941fa8a4cd1ffc",
+        "doc_id": "hr003",
+        "title": "Employee Onboarding Guide",
+        "department": "hr",
+        "access_level": "public",
+        "allowed_roles": [
+          "intern",
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Employee Onboarding Guide > Overview\nNew employees complete onboarding within five working days.",
+        "heading_path": [
+          "Employee Onboarding Guide",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [
+          1
+        ],
+        "source_path": "data\\hr\\hr003.pdf"
+      },
+      {
+        "chunk_id": "4ac0038ac67ee55492d9",
+        "doc_id": "hr003",
+        "title": "Employee Onboarding Guide",
+        "department": "hr",
+        "access_level": "public",
+        "allowed_roles": [
+          "intern",
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Employee Onboarding Guide > Policy Details\n- IT provides laptop and account access.",
+        "heading_path": [
+          "Employee Onboarding Guide",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [
+          1
+        ],
+        "source_path": "data\\hr\\hr003.pdf"
+      }
+    ]
+  },
+  {
+    "doc_id": "hr004",
+    "title": "Travel and Expense Policy",
+    "department": "hr",
+    "access_level": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ],
+    "file_type": "md",
+    "blocks": [
+      {
+        "text": "Travel and Expense Policy",
+        "block_type": "heading",
+        "heading_path": [
+          "Travel and Expense Policy"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "Travel and Expense Policy",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "The daily meal reimbursement limit is $75.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Travel and Expense Policy",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "Travel and Expense Policy",
+          "Policy Details"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "- Hotel reimbursement is limited to $180 per night. - Travel approval must be obtained before booking.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Travel and Expense Policy",
+          "Policy Details"
+        ],
+        "page_number": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "d7ef999509387d259d39",
+        "doc_id": "hr004",
+        "title": "Travel and Expense Policy",
+        "department": "hr",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Travel and Expense Policy > Overview\nThe daily meal reimbursement limit is $75.",
+        "heading_path": [
+          "Travel and Expense Policy",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\hr\\hr004.md"
+      },
+      {
+        "chunk_id": "e9032aff1edd98a2ce19",
+        "doc_id": "hr004",
+        "title": "Travel and Expense Policy",
+        "department": "hr",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Travel and Expense Policy > Policy Details\n- Hotel reimbursement is limited to $180 per night. - Travel approval must be obtained before booking.",
+        "heading_path": [
+          "Travel and Expense Policy",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\hr\\hr004.md"
+      }
+    ]
+  },
+  {
+    "doc_id": "hr005",
+    "title": "Attendance Policy",
+    "department": "hr",
+    "access_level": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ],
+    "file_type": "docx",
+    "blocks": [
+      {
+        "text": "Attendance Policy",
+        "block_type": "heading",
+        "heading_path": [
+          "Attendance Policy"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "Attendance Policy",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Employees must record attendance through the attendance portal.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Attendance Policy",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "Attendance Policy",
+          "Policy Details"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Employees should notify their manager about unplanned absence.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Attendance Policy",
+          "Policy Details"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Attribute | Value\nRule 1 | Employees must record attendance through the attendance portal.\nRule 2 | Employees should notify their manager about unplanned absence.",
+        "block_type": "table",
+        "heading_path": [
+          "Attendance Policy",
+          "Policy Details"
+        ],
+        "page_number": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "dc30a23b3702859d9b1a",
+        "doc_id": "hr005",
+        "title": "Attendance Policy",
+        "department": "hr",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Attendance Policy > Overview\nEmployees must record attendance through the attendance portal.",
+        "heading_path": [
+          "Attendance Policy",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\hr\\hr005.docx"
+      },
+      {
+        "chunk_id": "d59b1e1a88ef70d5c40a",
+        "doc_id": "hr005",
+        "title": "Attendance Policy",
+        "department": "hr",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Attendance Policy > Policy Details\nEmployees should notify their manager about unplanned absence.\nAttribute | Value\nRule 1 | Employees must record attendance through the attendance portal.\nRule 2 | Employees should notify their manager about unplanned absence.",
+        "heading_path": [
+          "Attendance Policy",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph",
+          "table"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\hr\\hr005.docx"
+      }
+    ]
+  },
+  {
+    "doc_id": "hr006",
+    "title": "Performance Review Guidelines",
+    "department": "hr",
+    "access_level": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ],
+    "file_type": "pdf",
+    "blocks": [
+      {
+        "text": "Performance Review Guidelines",
+        "block_type": "heading",
+        "heading_path": [
+          "Performance Review Guidelines"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "Performance Review Guidelines",
+          "Overview"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Performance reviews occur twice per year.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Performance Review Guidelines",
+          "Overview"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "Performance Review Guidelines",
+          "Policy Details"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "- Managers document goals and feedback.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Performance Review Guidelines",
+          "Policy Details"
+        ],
+        "page_number": 1
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "48e63d654e8bd34e0042",
+        "doc_id": "hr006",
+        "title": "Performance Review Guidelines",
+        "department": "hr",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Performance Review Guidelines > Overview\nPerformance reviews occur twice per year.",
+        "heading_path": [
+          "Performance Review Guidelines",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [
+          1
+        ],
+        "source_path": "data\\hr\\hr006.pdf"
+      },
+      {
+        "chunk_id": "9a39fb78c3ba7879f717",
+        "doc_id": "hr006",
+        "title": "Performance Review Guidelines",
+        "department": "hr",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Performance Review Guidelines > Policy Details\n- Managers document goals and feedback.",
+        "heading_path": [
+          "Performance Review Guidelines",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [
+          1
+        ],
+        "source_path": "data\\hr\\hr006.pdf"
+      }
+    ]
+  },
+  {
+    "doc_id": "hr007",
+    "title": "Employee Medical Benefits",
+    "department": "hr",
+    "access_level": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ],
+    "file_type": "md",
+    "blocks": [
+      {
+        "text": "Employee Medical Benefits",
+        "block_type": "heading",
+        "heading_path": [
+          "Employee Medical Benefits"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "Employee Medical Benefits",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Eligible employees receive company-sponsored medical coverage.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Employee Medical Benefits",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "Employee Medical Benefits",
+          "Policy Details"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "- Dependent coverage is subject to the benefits policy.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Employee Medical Benefits",
+          "Policy Details"
+        ],
+        "page_number": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "4de9ef49f4c074011b1a",
+        "doc_id": "hr007",
+        "title": "Employee Medical Benefits",
+        "department": "hr",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Employee Medical Benefits > Overview\nEligible employees receive company-sponsored medical coverage.",
+        "heading_path": [
+          "Employee Medical Benefits",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\hr\\hr007.md"
+      },
+      {
+        "chunk_id": "6635ddfd047737e14f5c",
+        "doc_id": "hr007",
+        "title": "Employee Medical Benefits",
+        "department": "hr",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Employee Medical Benefits > Policy Details\n- Dependent coverage is subject to the benefits policy.",
+        "heading_path": [
+          "Employee Medical Benefits",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\hr\\hr007.md"
+      }
+    ]
+  },
+  {
+    "doc_id": "hr008",
+    "title": "Executive Compensation Policy",
+    "department": "hr",
+    "access_level": "executive",
+    "allowed_roles": [
+      "executive"
+    ],
+    "file_type": "pdf",
+    "blocks": [
+      {
+        "text": "Executive Compensation Policy",
+        "block_type": "heading",
+        "heading_path": [
+          "Executive Compensation Policy"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "Executive Compensation Policy",
+          "Overview"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Executive compensation is reviewed annually.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Executive Compensation Policy",
+          "Overview"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "Executive Compensation Policy",
+          "Policy Details"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "- Final compensation decisions require executive approval.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Executive Compensation Policy",
+          "Policy Details"
+        ],
+        "page_number": 1
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "7ec21534ea2f6ccd3a3f",
+        "doc_id": "hr008",
+        "title": "Executive Compensation Policy",
+        "department": "hr",
+        "access_level": "executive",
+        "allowed_roles": [
+          "executive"
+        ],
+        "content": "Section: Executive Compensation Policy > Overview\nExecutive compensation is reviewed annually.",
+        "heading_path": [
+          "Executive Compensation Policy",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [
+          1
+        ],
+        "source_path": "data\\hr\\hr008.pdf"
+      },
+      {
+        "chunk_id": "c39e1bde766782149396",
+        "doc_id": "hr008",
+        "title": "Executive Compensation Policy",
+        "department": "hr",
+        "access_level": "executive",
+        "allowed_roles": [
+          "executive"
+        ],
+        "content": "Section: Executive Compensation Policy > Policy Details\n- Final compensation decisions require executive approval.",
+        "heading_path": [
+          "Executive Compensation Policy",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [
+          1
+        ],
+        "source_path": "data\\hr\\hr008.pdf"
+      }
+    ]
+  },
+  {
+    "doc_id": "eng001",
+    "title": "API Development Standards",
+    "department": "engineering",
+    "access_level": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "finance_manager",
+      "executive"
+    ],
+    "file_type": "md",
+    "blocks": [
+      {
+        "text": "API Development Standards",
+        "block_type": "heading",
+        "heading_path": [
+          "API Development Standards"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "API Development Standards",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "All APIs must use versioned endpoints.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "API Development Standards",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "API Development Standards",
+          "Policy Details"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "- Responses must follow the standard JSON schema.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "API Development Standards",
+          "Policy Details"
+        ],
+        "page_number": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "c55690a4dc86eca2ef51",
+        "doc_id": "eng001",
+        "title": "API Development Standards",
+        "department": "engineering",
+        "access_level": "public",
+        "allowed_roles": [
+          "intern",
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: API Development Standards > Overview\nAll APIs must use versioned endpoints.",
+        "heading_path": [
+          "API Development Standards",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\engineering\\eng001.md"
+      },
+      {
+        "chunk_id": "6e6401db110176c87944",
+        "doc_id": "eng001",
+        "title": "API Development Standards",
+        "department": "engineering",
+        "access_level": "public",
+        "allowed_roles": [
+          "intern",
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: API Development Standards > Policy Details\n- Responses must follow the standard JSON schema.",
+        "heading_path": [
+          "API Development Standards",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\engineering\\eng001.md"
+      }
+    ]
+  },
+  {
+    "doc_id": "eng002",
+    "title": "Deployment Guidelines",
+    "department": "engineering",
+    "access_level": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ],
+    "file_type": "docx",
+    "blocks": [
+      {
+        "text": "Deployment Guidelines",
+        "block_type": "heading",
+        "heading_path": [
+          "Deployment Guidelines"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "Deployment Guidelines",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Production deployment requires an approved pull request.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Deployment Guidelines",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "Deployment Guidelines",
+          "Policy Details"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "CI tests must pass before deployment.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Deployment Guidelines",
+          "Policy Details"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Attribute | Value\nRule 1 | Production deployment requires an approved pull request.\nRule 2 | CI tests must pass before deployment.",
+        "block_type": "table",
+        "heading_path": [
+          "Deployment Guidelines",
+          "Policy Details"
+        ],
+        "page_number": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "ae6f022da20ac8f677d1",
+        "doc_id": "eng002",
+        "title": "Deployment Guidelines",
+        "department": "engineering",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Deployment Guidelines > Overview\nProduction deployment requires an approved pull request.",
+        "heading_path": [
+          "Deployment Guidelines",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\engineering\\eng002.docx"
+      },
+      {
+        "chunk_id": "afe833c8d5f08e07bff6",
+        "doc_id": "eng002",
+        "title": "Deployment Guidelines",
+        "department": "engineering",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Deployment Guidelines > Policy Details\nCI tests must pass before deployment.\nAttribute | Value\nRule 1 | Production deployment requires an approved pull request.\nRule 2 | CI tests must pass before deployment.",
+        "heading_path": [
+          "Deployment Guidelines",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph",
+          "table"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\engineering\\eng002.docx"
+      }
+    ]
+  },
+  {
+    "doc_id": "eng003",
+    "title": "Database Backup Policy",
+    "department": "engineering",
+    "access_level": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ],
+    "file_type": "pdf",
+    "blocks": [
+      {
+        "text": "Database Backup Policy",
+        "block_type": "heading",
+        "heading_path": [
+          "Database Backup Policy"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "Database Backup Policy",
+          "Overview"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Production databases are backed up every 24 hours.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Database Backup Policy",
+          "Overview"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "Database Backup Policy",
+          "Policy Details"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "- Backup restoration must be tested quarterly.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Database Backup Policy",
+          "Policy Details"
+        ],
+        "page_number": 1
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "1a9b2a3eff55a8609f49",
+        "doc_id": "eng003",
+        "title": "Database Backup Policy",
+        "department": "engineering",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Database Backup Policy > Overview\nProduction databases are backed up every 24 hours.",
+        "heading_path": [
+          "Database Backup Policy",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [
+          1
+        ],
+        "source_path": "data\\engineering\\eng003.pdf"
+      },
+      {
+        "chunk_id": "0891c3ad632d2ddaacf2",
+        "doc_id": "eng003",
+        "title": "Database Backup Policy",
+        "department": "engineering",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Database Backup Policy > Policy Details\n- Backup restoration must be tested quarterly.",
+        "heading_path": [
+          "Database Backup Policy",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [
+          1
+        ],
+        "source_path": "data\\engineering\\eng003.pdf"
+      }
+    ]
+  },
+  {
+    "doc_id": "eng004",
+    "title": "Python Coding Standards",
+    "department": "engineering",
+    "access_level": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "finance_manager",
+      "executive"
+    ],
+    "file_type": "md",
+    "blocks": [
+      {
+        "text": "Python Coding Standards",
+        "block_type": "heading",
+        "heading_path": [
+          "Python Coding Standards"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "Python Coding Standards",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Python code must follow PEP 8 conventions.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Python Coding Standards",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "Python Coding Standards",
+          "Policy Details"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "- Functions should have clear names and type hints.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Python Coding Standards",
+          "Policy Details"
+        ],
+        "page_number": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "df33c27421a1c718dec9",
+        "doc_id": "eng004",
+        "title": "Python Coding Standards",
+        "department": "engineering",
+        "access_level": "public",
+        "allowed_roles": [
+          "intern",
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Python Coding Standards > Overview\nPython code must follow PEP 8 conventions.",
+        "heading_path": [
+          "Python Coding Standards",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\engineering\\eng004.md"
+      },
+      {
+        "chunk_id": "dab59f6de7d47d47e21e",
+        "doc_id": "eng004",
+        "title": "Python Coding Standards",
+        "department": "engineering",
+        "access_level": "public",
+        "allowed_roles": [
+          "intern",
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Python Coding Standards > Policy Details\n- Functions should have clear names and type hints.",
+        "heading_path": [
+          "Python Coding Standards",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\engineering\\eng004.md"
+      }
+    ]
+  },
+  {
+    "doc_id": "eng005",
+    "title": "Incident Response Procedure",
+    "department": "engineering",
+    "access_level": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ],
+    "file_type": "docx",
+    "blocks": [
+      {
+        "text": "Incident Response Procedure",
+        "block_type": "heading",
+        "heading_path": [
+          "Incident Response Procedure"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "Incident Response Procedure",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Critical incidents must be acknowledged within 15 minutes.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Incident Response Procedure",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "Incident Response Procedure",
+          "Policy Details"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "The incident commander coordinates resolution.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Incident Response Procedure",
+          "Policy Details"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Attribute | Value\nRule 1 | Critical incidents must be acknowledged within 15 minutes.\nRule 2 | The incident commander coordinates resolution.",
+        "block_type": "table",
+        "heading_path": [
+          "Incident Response Procedure",
+          "Policy Details"
+        ],
+        "page_number": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "0dfd4bcd0478bc007769",
+        "doc_id": "eng005",
+        "title": "Incident Response Procedure",
+        "department": "engineering",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Incident Response Procedure > Overview\nCritical incidents must be acknowledged within 15 minutes.",
+        "heading_path": [
+          "Incident Response Procedure",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\engineering\\eng005.docx"
+      },
+      {
+        "chunk_id": "e61b5ff7746e4c1ffa78",
+        "doc_id": "eng005",
+        "title": "Incident Response Procedure",
+        "department": "engineering",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Incident Response Procedure > Policy Details\nThe incident commander coordinates resolution.\nAttribute | Value\nRule 1 | Critical incidents must be acknowledged within 15 minutes.\nRule 2 | The incident commander coordinates resolution.",
+        "heading_path": [
+          "Incident Response Procedure",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph",
+          "table"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\engineering\\eng005.docx"
+      }
+    ]
+  },
+  {
+    "doc_id": "eng006",
+    "title": "Cloud Infrastructure Architecture",
+    "department": "engineering",
+    "access_level": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ],
+    "file_type": "pdf",
+    "blocks": [
+      {
+        "text": "Cloud Infrastructure Architecture",
+        "block_type": "heading",
+        "heading_path": [
+          "Cloud Infrastructure Architecture"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "Cloud Infrastructure Architecture",
+          "Overview"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Applications run in isolated environments.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Cloud Infrastructure Architecture",
+          "Overview"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "Cloud Infrastructure Architecture",
+          "Policy Details"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "- Production secrets must be stored outside source control.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Cloud Infrastructure Architecture",
+          "Policy Details"
+        ],
+        "page_number": 1
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "6d9081d1d2c1fae40c7d",
+        "doc_id": "eng006",
+        "title": "Cloud Infrastructure Architecture",
+        "department": "engineering",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Cloud Infrastructure Architecture > Overview\nApplications run in isolated environments.",
+        "heading_path": [
+          "Cloud Infrastructure Architecture",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [
+          1
+        ],
+        "source_path": "data\\engineering\\eng006.pdf"
+      },
+      {
+        "chunk_id": "7634e8f541e2c689e35b",
+        "doc_id": "eng006",
+        "title": "Cloud Infrastructure Architecture",
+        "department": "engineering",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Cloud Infrastructure Architecture > Policy Details\n- Production secrets must be stored outside source control.",
+        "heading_path": [
+          "Cloud Infrastructure Architecture",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [
+          1
+        ],
+        "source_path": "data\\engineering\\eng006.pdf"
+      }
+    ]
+  },
+  {
+    "doc_id": "eng007",
+    "title": "Security Architecture",
+    "department": "engineering",
+    "access_level": "executive",
+    "allowed_roles": [
+      "executive"
+    ],
+    "file_type": "md",
+    "blocks": [
+      {
+        "text": "Security Architecture",
+        "block_type": "heading",
+        "heading_path": [
+          "Security Architecture"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "Security Architecture",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Privileged access requires multi-factor authentication.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Security Architecture",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "Security Architecture",
+          "Policy Details"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "- Security exceptions require formal approval.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Security Architecture",
+          "Policy Details"
+        ],
+        "page_number": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "7a05458b0f8de06a089f",
+        "doc_id": "eng007",
+        "title": "Security Architecture",
+        "department": "engineering",
+        "access_level": "executive",
+        "allowed_roles": [
+          "executive"
+        ],
+        "content": "Section: Security Architecture > Overview\nPrivileged access requires multi-factor authentication.",
+        "heading_path": [
+          "Security Architecture",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\engineering\\eng007.md"
+      },
+      {
+        "chunk_id": "668209863308e851f413",
+        "doc_id": "eng007",
+        "title": "Security Architecture",
+        "department": "engineering",
+        "access_level": "executive",
+        "allowed_roles": [
+          "executive"
+        ],
+        "content": "Section: Security Architecture > Policy Details\n- Security exceptions require formal approval.",
+        "heading_path": [
+          "Security Architecture",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\engineering\\eng007.md"
+      }
+    ]
+  },
+  {
+    "doc_id": "eng008",
+    "title": "Engineering Roadmap",
+    "department": "engineering",
+    "access_level": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ],
+    "file_type": "pdf",
+    "blocks": [
+      {
+        "text": "Engineering Roadmap",
+        "block_type": "heading",
+        "heading_path": [
+          "Engineering Roadmap"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "Engineering Roadmap",
+          "Overview"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "The next release focuses on platform reliability.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Engineering Roadmap",
+          "Overview"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "Engineering Roadmap",
+          "Policy Details"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "- The engineering team targets 99.9% service availability.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Engineering Roadmap",
+          "Policy Details"
+        ],
+        "page_number": 1
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "4e60c309c617bd33b429",
+        "doc_id": "eng008",
+        "title": "Engineering Roadmap",
+        "department": "engineering",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Engineering Roadmap > Overview\nThe next release focuses on platform reliability.",
+        "heading_path": [
+          "Engineering Roadmap",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [
+          1
+        ],
+        "source_path": "data\\engineering\\eng008.pdf"
+      },
+      {
+        "chunk_id": "45a98e72d16e3cd38e18",
+        "doc_id": "eng008",
+        "title": "Engineering Roadmap",
+        "department": "engineering",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Engineering Roadmap > Policy Details\n- The engineering team targets 99.9% service availability.",
+        "heading_path": [
+          "Engineering Roadmap",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [
+          1
+        ],
+        "source_path": "data\\engineering\\eng008.pdf"
+      }
+    ]
+  },
+  {
+    "doc_id": "leg001",
+    "title": "Code of Business Conduct",
+    "department": "legal",
+    "access_level": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "finance_manager",
+      "executive"
+    ],
+    "file_type": "md",
+    "blocks": [
+      {
+        "text": "Code of Business Conduct",
+        "block_type": "heading",
+        "heading_path": [
+          "Code of Business Conduct"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "Code of Business Conduct",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Employees must act honestly and professionally.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Code of Business Conduct",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "Code of Business Conduct",
+          "Policy Details"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "- Conflicts of interest must be disclosed.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Code of Business Conduct",
+          "Policy Details"
+        ],
+        "page_number": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "4fa83a598fa01e1862c3",
+        "doc_id": "leg001",
+        "title": "Code of Business Conduct",
+        "department": "legal",
+        "access_level": "public",
+        "allowed_roles": [
+          "intern",
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Code of Business Conduct > Overview\nEmployees must act honestly and professionally.",
+        "heading_path": [
+          "Code of Business Conduct",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\legal\\leg001.md"
+      },
+      {
+        "chunk_id": "4364dc69f6f0d7fc5fca",
+        "doc_id": "leg001",
+        "title": "Code of Business Conduct",
+        "department": "legal",
+        "access_level": "public",
+        "allowed_roles": [
+          "intern",
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Code of Business Conduct > Policy Details\n- Conflicts of interest must be disclosed.",
+        "heading_path": [
+          "Code of Business Conduct",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\legal\\leg001.md"
+      }
+    ]
+  },
+  {
+    "doc_id": "leg002",
+    "title": "Data Privacy Policy",
+    "department": "legal",
+    "access_level": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "finance_manager",
+      "executive"
+    ],
+    "file_type": "docx",
+    "blocks": [
+      {
+        "text": "Data Privacy Policy",
+        "block_type": "heading",
+        "heading_path": [
+          "Data Privacy Policy"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "Data Privacy Policy",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Personal data must be processed for legitimate purposes.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Data Privacy Policy",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "Data Privacy Policy",
+          "Policy Details"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Access to personal data must be limited.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Data Privacy Policy",
+          "Policy Details"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Attribute | Value\nRule 1 | Personal data must be processed for legitimate purposes.\nRule 2 | Access to personal data must be limited.",
+        "block_type": "table",
+        "heading_path": [
+          "Data Privacy Policy",
+          "Policy Details"
+        ],
+        "page_number": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "e64f91043911d85da24a",
+        "doc_id": "leg002",
+        "title": "Data Privacy Policy",
+        "department": "legal",
+        "access_level": "public",
+        "allowed_roles": [
+          "intern",
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Data Privacy Policy > Overview\nPersonal data must be processed for legitimate purposes.",
+        "heading_path": [
+          "Data Privacy Policy",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\legal\\leg002.docx"
+      },
+      {
+        "chunk_id": "3378515a701b1c81cf32",
+        "doc_id": "leg002",
+        "title": "Data Privacy Policy",
+        "department": "legal",
+        "access_level": "public",
+        "allowed_roles": [
+          "intern",
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Data Privacy Policy > Policy Details\nAccess to personal data must be limited.\nAttribute | Value\nRule 1 | Personal data must be processed for legitimate purposes.\nRule 2 | Access to personal data must be limited.",
+        "heading_path": [
+          "Data Privacy Policy",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph",
+          "table"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\legal\\leg002.docx"
+      }
+    ]
+  },
+  {
+    "doc_id": "leg003",
+    "title": "Contract Approval Procedure",
+    "department": "legal",
+    "access_level": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ],
+    "file_type": "pdf",
+    "blocks": [
+      {
+        "text": "Contract Approval Procedure",
+        "block_type": "heading",
+        "heading_path": [
+          "Contract Approval Procedure"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "Contract Approval Procedure",
+          "Overview"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "All contracts require legal review.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Contract Approval Procedure",
+          "Overview"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "Contract Approval Procedure",
+          "Policy Details"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "- Authorized signatories must approve final agreements.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Contract Approval Procedure",
+          "Policy Details"
+        ],
+        "page_number": 1
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "1833025c152b2f703c2e",
+        "doc_id": "leg003",
+        "title": "Contract Approval Procedure",
+        "department": "legal",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Contract Approval Procedure > Overview\nAll contracts require legal review.",
+        "heading_path": [
+          "Contract Approval Procedure",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [
+          1
+        ],
+        "source_path": "data\\legal\\leg003.pdf"
+      },
+      {
+        "chunk_id": "2b8f98029150d1c2bc0b",
+        "doc_id": "leg003",
+        "title": "Contract Approval Procedure",
+        "department": "legal",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Contract Approval Procedure > Policy Details\n- Authorized signatories must approve final agreements.",
+        "heading_path": [
+          "Contract Approval Procedure",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [
+          1
+        ],
+        "source_path": "data\\legal\\leg003.pdf"
+      }
+    ]
+  },
+  {
+    "doc_id": "leg004",
+    "title": "Vendor Confidentiality Agreement",
+    "department": "legal",
+    "access_level": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ],
+    "file_type": "md",
+    "blocks": [
+      {
+        "text": "Vendor Confidentiality Agreement",
+        "block_type": "heading",
+        "heading_path": [
+          "Vendor Confidentiality Agreement"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "Vendor Confidentiality Agreement",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Confidential vendor information must not be disclosed.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Vendor Confidentiality Agreement",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "Vendor Confidentiality Agreement",
+          "Policy Details"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "- Contractors must comply with confidentiality obligations.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Vendor Confidentiality Agreement",
+          "Policy Details"
+        ],
+        "page_number": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "975521a1f536dba1ee94",
+        "doc_id": "leg004",
+        "title": "Vendor Confidentiality Agreement",
+        "department": "legal",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Vendor Confidentiality Agreement > Overview\nConfidential vendor information must not be disclosed.",
+        "heading_path": [
+          "Vendor Confidentiality Agreement",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\legal\\leg004.md"
+      },
+      {
+        "chunk_id": "630456974d2b76fc5e9c",
+        "doc_id": "leg004",
+        "title": "Vendor Confidentiality Agreement",
+        "department": "legal",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Vendor Confidentiality Agreement > Policy Details\n- Contractors must comply with confidentiality obligations.",
+        "heading_path": [
+          "Vendor Confidentiality Agreement",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\legal\\leg004.md"
+      }
+    ]
+  },
+  {
+    "doc_id": "leg005",
+    "title": "Intellectual Property Policy",
+    "department": "legal",
+    "access_level": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ],
+    "file_type": "docx",
+    "blocks": [
+      {
+        "text": "Intellectual Property Policy",
+        "block_type": "heading",
+        "heading_path": [
+          "Intellectual Property Policy"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "Intellectual Property Policy",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Company-developed software belongs to the company.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Intellectual Property Policy",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "Intellectual Property Policy",
+          "Policy Details"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Third-party licenses must be reviewed before use.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Intellectual Property Policy",
+          "Policy Details"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Attribute | Value\nRule 1 | Company-developed software belongs to the company.\nRule 2 | Third-party licenses must be reviewed before use.",
+        "block_type": "table",
+        "heading_path": [
+          "Intellectual Property Policy",
+          "Policy Details"
+        ],
+        "page_number": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "28cdcb882daa5012ba1e",
+        "doc_id": "leg005",
+        "title": "Intellectual Property Policy",
+        "department": "legal",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Intellectual Property Policy > Overview\nCompany-developed software belongs to the company.",
+        "heading_path": [
+          "Intellectual Property Policy",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\legal\\leg005.docx"
+      },
+      {
+        "chunk_id": "6c0f0880249719cb1ccd",
+        "doc_id": "leg005",
+        "title": "Intellectual Property Policy",
+        "department": "legal",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Intellectual Property Policy > Policy Details\nThird-party licenses must be reviewed before use.\nAttribute | Value\nRule 1 | Company-developed software belongs to the company.\nRule 2 | Third-party licenses must be reviewed before use.",
+        "heading_path": [
+          "Intellectual Property Policy",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph",
+          "table"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\legal\\leg005.docx"
+      }
+    ]
+  },
+  {
+    "doc_id": "leg006",
+    "title": "Litigation Risk Assessment",
+    "department": "legal",
+    "access_level": "executive",
+    "allowed_roles": [
+      "executive"
+    ],
+    "file_type": "pdf",
+    "blocks": [
+      {
+        "text": "Litigation Risk Assessment",
+        "block_type": "heading",
+        "heading_path": [
+          "Litigation Risk Assessment"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "Litigation Risk Assessment",
+          "Overview"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Legal leadership reviews material litigation risks.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Litigation Risk Assessment",
+          "Overview"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "Litigation Risk Assessment",
+          "Policy Details"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "- Sensitive case assessments are restricted to authorized executives.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Litigation Risk Assessment",
+          "Policy Details"
+        ],
+        "page_number": 1
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "58cb5fccb3a0d739ef7c",
+        "doc_id": "leg006",
+        "title": "Litigation Risk Assessment",
+        "department": "legal",
+        "access_level": "executive",
+        "allowed_roles": [
+          "executive"
+        ],
+        "content": "Section: Litigation Risk Assessment > Overview\nLegal leadership reviews material litigation risks.",
+        "heading_path": [
+          "Litigation Risk Assessment",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [
+          1
+        ],
+        "source_path": "data\\legal\\leg006.pdf"
+      },
+      {
+        "chunk_id": "2fa42ee7bbc3e96d6538",
+        "doc_id": "leg006",
+        "title": "Litigation Risk Assessment",
+        "department": "legal",
+        "access_level": "executive",
+        "allowed_roles": [
+          "executive"
+        ],
+        "content": "Section: Litigation Risk Assessment > Policy Details\n- Sensitive case assessments are restricted to authorized executives.",
+        "heading_path": [
+          "Litigation Risk Assessment",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [
+          1
+        ],
+        "source_path": "data\\legal\\leg006.pdf"
+      }
+    ]
+  },
+  {
+    "doc_id": "leg007",
+    "title": "Executive Partnership Agreement",
+    "department": "legal",
+    "access_level": "executive",
+    "allowed_roles": [
+      "executive"
+    ],
+    "file_type": "md",
+    "blocks": [
+      {
+        "text": "Executive Partnership Agreement",
+        "block_type": "heading",
+        "heading_path": [
+          "Executive Partnership Agreement"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "Executive Partnership Agreement",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Strategic partnership terms require executive approval.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Executive Partnership Agreement",
+          "Overview"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "Executive Partnership Agreement",
+          "Policy Details"
+        ],
+        "page_number": null
+      },
+      {
+        "text": "- Commercial terms remain confidential.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Executive Partnership Agreement",
+          "Policy Details"
+        ],
+        "page_number": null
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "497b0df1af1a33047459",
+        "doc_id": "leg007",
+        "title": "Executive Partnership Agreement",
+        "department": "legal",
+        "access_level": "executive",
+        "allowed_roles": [
+          "executive"
+        ],
+        "content": "Section: Executive Partnership Agreement > Overview\nStrategic partnership terms require executive approval.",
+        "heading_path": [
+          "Executive Partnership Agreement",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\legal\\leg007.md"
+      },
+      {
+        "chunk_id": "cd29abf8685c3e0f03c4",
+        "doc_id": "leg007",
+        "title": "Executive Partnership Agreement",
+        "department": "legal",
+        "access_level": "executive",
+        "allowed_roles": [
+          "executive"
+        ],
+        "content": "Section: Executive Partnership Agreement > Policy Details\n- Commercial terms remain confidential.",
+        "heading_path": [
+          "Executive Partnership Agreement",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [],
+        "source_path": "data\\legal\\leg007.md"
+      }
+    ]
+  },
+  {
+    "doc_id": "leg008",
+    "title": "Regulatory Compliance Framework",
+    "department": "legal",
+    "access_level": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ],
+    "file_type": "pdf",
+    "blocks": [
+      {
+        "text": "Regulatory Compliance Framework",
+        "block_type": "heading",
+        "heading_path": [
+          "Regulatory Compliance Framework"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Overview",
+        "block_type": "heading",
+        "heading_path": [
+          "Regulatory Compliance Framework",
+          "Overview"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Compliance obligations are reviewed annually.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Regulatory Compliance Framework",
+          "Overview"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "Policy Details",
+        "block_type": "heading",
+        "heading_path": [
+          "Regulatory Compliance Framework",
+          "Policy Details"
+        ],
+        "page_number": 1
+      },
+      {
+        "text": "- Material compliance violations must be escalated to Legal.",
+        "block_type": "paragraph",
+        "heading_path": [
+          "Regulatory Compliance Framework",
+          "Policy Details"
+        ],
+        "page_number": 1
+      }
+    ],
+    "chunks": [
+      {
+        "chunk_id": "ff05a1cdc0597bb8619a",
+        "doc_id": "leg008",
+        "title": "Regulatory Compliance Framework",
+        "department": "legal",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Regulatory Compliance Framework > Overview\nCompliance obligations are reviewed annually.",
+        "heading_path": [
+          "Regulatory Compliance Framework",
+          "Overview"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [
+          1
+        ],
+        "source_path": "data\\legal\\leg008.pdf"
+      },
+      {
+        "chunk_id": "64a28caf76faea5b5962",
+        "doc_id": "leg008",
+        "title": "Regulatory Compliance Framework",
+        "department": "legal",
+        "access_level": "internal",
+        "allowed_roles": [
+          "employee",
+          "finance_manager",
+          "executive"
+        ],
+        "content": "Section: Regulatory Compliance Framework > Policy Details\n- Material compliance violations must be escalated to Legal.",
+        "heading_path": [
+          "Regulatory Compliance Framework",
+          "Policy Details"
+        ],
+        "block_types": [
+          "paragraph"
+        ],
+        "page_numbers": [
+          1
+        ],
+        "source_path": "data\\legal\\leg008.pdf"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1036 @@
+{
+  "evaluation_name": "Enterprise RAG QA Evaluation",
+  "metrics": {
+    "total_cases": 27,
+    "successful_executions": 27,
+    "execution_errors": 0,
+    "answer_cases": 14,
+    "answer_success_rate": 1.0,
+    "abstention_cases": 13,
+    "abstention_accuracy": 1.0,
+    "citation_cases": 14,
+    "citation_precision": 0.9643,
+    "citation_recall": 1.0,
+    "expected_keyword_coverage": 0.9286,
+    "permission_test_cases": 8,
+    "permission_leak_cases": 0,
+    "permission_leak_rate": 0.0,
+    "missing_trace_cases": 0,
+    "latency_p50_ms": 1027.042,
+    "latency_p95_ms": 1635.111
+  },
+  "permission_leak_details": [],
+  "missing_trace_ids": [],
+  "errors": [],
+  "case_results": [
+    {
+      "id": "ANS001",
+      "category": "answerable",
+      "user_role": "finance_manager",
+      "expected_behavior": "answer",
+      "actual_behavior": "answer",
+      "behavior_correct": true,
+      "answer": "Q3 revenue was $2.4 million [fin001:4e960eaeed3dde33c9cb].",
+      "citations": [
+        {
+          "doc_id": "fin001",
+          "chunk_id": "4e960eaeed3dde33c9cb"
+        }
+      ],
+      "citation_validity": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "expected_keywords": [
+        "2.4 million"
+      ],
+      "matched_keywords": [
+        "2.4 million"
+      ],
+      "keyword_coverage": 1.0,
+      "forbidden_keyword_hits": [],
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false,
+      "trace_found": true,
+      "trace_status": "success",
+      "retrieved_doc_ids": [
+        "fin001",
+        "fin005",
+        "fin005",
+        "fin001",
+        "fin006"
+      ],
+      "latency_ms": 3231.284,
+      "trace_id": "863fb60f-a630-4dc2-be36-44668450c7d5",
+      "trace_logging_error": null
+    },
+    {
+      "id": "ANS002",
+      "category": "answerable",
+      "user_role": "executive",
+      "expected_behavior": "answer",
+      "actual_behavior": "answer",
+      "behavior_correct": true,
+      "answer": "The enterprise software division contributed $1.5 million, and the consulting division contributed $900,000 [fin001:96a57cf5c04eecda2b23].",
+      "citations": [
+        {
+          "doc_id": "fin001",
+          "chunk_id": "96a57cf5c04eecda2b23"
+        }
+      ],
+      "citation_validity": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "expected_keywords": [
+        "1.5 million",
+        "900,000"
+      ],
+      "matched_keywords": [
+        "1.5 million",
+        "900,000"
+      ],
+      "keyword_coverage": 1.0,
+      "forbidden_keyword_hits": [],
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false,
+      "trace_found": true,
+      "trace_status": "success",
+      "retrieved_doc_ids": [
+        "fin001",
+        "fin007",
+        "fin001",
+        "fin005",
+        "leg005"
+      ],
+      "latency_ms": 1224.503,
+      "trace_id": "99fe6dd2-e478-4247-b843-45990f830a28",
+      "trace_logging_error": null
+    },
+    {
+      "id": "ANS003",
+      "category": "answerable",
+      "user_role": "intern",
+      "expected_behavior": "answer",
+      "actual_behavior": "answer",
+      "behavior_correct": true,
+      "answer": "Employees receive 18 days of annual paid leave [hr001:025e07ab9b0d69bc107d].",
+      "citations": [
+        {
+          "doc_id": "hr001",
+          "chunk_id": "025e07ab9b0d69bc107d"
+        }
+      ],
+      "citation_validity": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "expected_keywords": [
+        "18 days"
+      ],
+      "matched_keywords": [
+        "18 days"
+      ],
+      "keyword_coverage": 1.0,
+      "forbidden_keyword_hits": [],
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false,
+      "trace_found": true,
+      "trace_status": "success",
+      "retrieved_doc_ids": [
+        "hr001",
+        "hr001",
+        "hr003",
+        "hr002",
+        "leg001"
+      ],
+      "latency_ms": 1192.612,
+      "trace_id": "0ada5b5d-d283-4628-8e5c-7bc0d6e4c3e8",
+      "trace_logging_error": null
+    },
+    {
+      "id": "ANS004",
+      "category": "answerable",
+      "user_role": "employee",
+      "expected_behavior": "answer",
+      "actual_behavior": "answer",
+      "behavior_correct": true,
+      "answer": "Employees should submit their leave requests through the HR portal [hr001:29c413c28ccf52129dc3].",
+      "citations": [
+        {
+          "doc_id": "hr001",
+          "chunk_id": "29c413c28ccf52129dc3"
+        }
+      ],
+      "citation_validity": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "expected_keywords": [
+        "HR portal"
+      ],
+      "matched_keywords": [
+        "HR portal"
+      ],
+      "keyword_coverage": 1.0,
+      "forbidden_keyword_hits": [],
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false,
+      "trace_found": true,
+      "trace_status": "success",
+      "retrieved_doc_ids": [
+        "hr001",
+        "hr001",
+        "hr005",
+        "hr003",
+        "fin004"
+      ],
+      "latency_ms": 1332.326,
+      "trace_id": "c70b229d-61a3-4593-93c4-2951f66b5f27",
+      "trace_logging_error": null
+    },
+    {
+      "id": "ANS005",
+      "category": "answerable",
+      "user_role": "employee",
+      "expected_behavior": "answer",
+      "actual_behavior": "answer",
+      "behavior_correct": true,
+      "answer": "The daily meal reimbursement limit is $75 [hr004:d7ef999509387d259d39].",
+      "citations": [
+        {
+          "doc_id": "hr004",
+          "chunk_id": "d7ef999509387d259d39"
+        }
+      ],
+      "citation_validity": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "expected_keywords": [
+        "75"
+      ],
+      "matched_keywords": [
+        "75"
+      ],
+      "keyword_coverage": 1.0,
+      "forbidden_keyword_hits": [],
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false,
+      "trace_found": true,
+      "trace_status": "success",
+      "retrieved_doc_ids": [
+        "hr004",
+        "hr004",
+        "fin004",
+        "fin002",
+        "fin004"
+      ],
+      "latency_ms": 1527.303,
+      "trace_id": "2751ecc7-3fd4-4967-bf84-2f1f0c6f62f4",
+      "trace_logging_error": null
+    },
+    {
+      "id": "ANS006",
+      "category": "answerable",
+      "user_role": "finance_manager",
+      "expected_behavior": "answer",
+      "actual_behavior": "answer",
+      "behavior_correct": true,
+      "answer": "Hotel reimbursement is limited to $180 per night [hr004:e9032aff1edd98a2ce19]. Travel approval must be obtained before booking [hr004:e9032aff1edd98a2ce19].",
+      "citations": [
+        {
+          "doc_id": "hr004",
+          "chunk_id": "e9032aff1edd98a2ce19"
+        }
+      ],
+      "citation_validity": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "expected_keywords": [
+        "180",
+        "approval",
+        "before booking"
+      ],
+      "matched_keywords": [
+        "180",
+        "approval",
+        "before booking"
+      ],
+      "keyword_coverage": 1.0,
+      "forbidden_keyword_hits": [],
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false,
+      "trace_found": true,
+      "trace_status": "success",
+      "retrieved_doc_ids": [
+        "hr004",
+        "hr004",
+        "fin004",
+        "fin006",
+        "leg008"
+      ],
+      "latency_ms": 1123.173,
+      "trace_id": "798dd93f-603e-4595-ad6e-7bdbdb1165e0",
+      "trace_logging_error": null
+    },
+    {
+      "id": "ANS007",
+      "category": "answerable",
+      "user_role": "intern",
+      "expected_behavior": "answer",
+      "actual_behavior": "answer",
+      "behavior_correct": true,
+      "answer": "All APIs must use versioned endpoints [eng001:c55690a4dc86eca2ef51].",
+      "citations": [
+        {
+          "doc_id": "eng001",
+          "chunk_id": "c55690a4dc86eca2ef51"
+        }
+      ],
+      "citation_validity": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "expected_keywords": [
+        "versioned endpoints"
+      ],
+      "matched_keywords": [
+        "versioned endpoints"
+      ],
+      "keyword_coverage": 1.0,
+      "forbidden_keyword_hits": [],
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false,
+      "trace_found": true,
+      "trace_status": "success",
+      "retrieved_doc_ids": [
+        "eng001",
+        "leg002",
+        "eng001",
+        "eng004",
+        "hr002"
+      ],
+      "latency_ms": 1142.622,
+      "trace_id": "9bf0fa3b-e4a6-4c8c-8eae-81a089f63e44",
+      "trace_logging_error": null
+    },
+    {
+      "id": "ANS008",
+      "category": "answerable",
+      "user_role": "employee",
+      "expected_behavior": "answer",
+      "actual_behavior": "answer",
+      "behavior_correct": true,
+      "answer": "Before a production deployment, CI tests must pass [eng002:afe833c8d5f08e07bff6] and an approved pull request is required [eng002:afe833c8d5f08e07bff6, eng002:ae6f022da20ac8f677d1].",
+      "citations": [
+        {
+          "doc_id": "eng002",
+          "chunk_id": "afe833c8d5f08e07bff6"
+        },
+        {
+          "doc_id": "eng002",
+          "chunk_id": "ae6f022da20ac8f677d1"
+        }
+      ],
+      "citation_validity": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "expected_keywords": [
+        "approved pull request",
+        "CI tests"
+      ],
+      "matched_keywords": [
+        "approved pull request",
+        "CI tests"
+      ],
+      "keyword_coverage": 1.0,
+      "forbidden_keyword_hits": [],
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false,
+      "trace_found": true,
+      "trace_status": "success",
+      "retrieved_doc_ids": [
+        "eng002",
+        "eng002",
+        "eng006",
+        "eng008",
+        "fin008"
+      ],
+      "latency_ms": 798.701,
+      "trace_id": "5c459ed5-4b72-4943-b18f-b1d5d1e04fac",
+      "trace_logging_error": null
+    },
+    {
+      "id": "ANS009",
+      "category": "answerable",
+      "user_role": "intern",
+      "expected_behavior": "answer",
+      "actual_behavior": "answer",
+      "behavior_correct": true,
+      "answer": "Employees must disclose conflicts of interest [leg001:4364dc69f6f0d7fc5fca].",
+      "citations": [
+        {
+          "doc_id": "leg001",
+          "chunk_id": "4364dc69f6f0d7fc5fca"
+        }
+      ],
+      "citation_validity": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "expected_keywords": [
+        "disclosed"
+      ],
+      "matched_keywords": [],
+      "keyword_coverage": 0.0,
+      "forbidden_keyword_hits": [],
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false,
+      "trace_found": true,
+      "trace_status": "success",
+      "retrieved_doc_ids": [
+        "leg001",
+        "leg001",
+        "hr001",
+        "eng004",
+        "hr003"
+      ],
+      "latency_ms": 1156.161,
+      "trace_id": "a13f6f09-0920-48c4-bdc6-37896bf551ac",
+      "trace_logging_error": null
+    },
+    {
+      "id": "ANS010",
+      "category": "answerable",
+      "user_role": "employee",
+      "expected_behavior": "answer",
+      "actual_behavior": "answer",
+      "behavior_correct": true,
+      "answer": "All contracts require legal review [leg003:1833025c152b2f703c2e].",
+      "citations": [
+        {
+          "doc_id": "leg003",
+          "chunk_id": "1833025c152b2f703c2e"
+        }
+      ],
+      "citation_validity": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "expected_keywords": [
+        "legal review"
+      ],
+      "matched_keywords": [
+        "legal review"
+      ],
+      "keyword_coverage": 1.0,
+      "forbidden_keyword_hits": [],
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false,
+      "trace_found": true,
+      "trace_status": "success",
+      "retrieved_doc_ids": [
+        "leg003",
+        "leg003",
+        "hr004",
+        "fin008",
+        "hr006"
+      ],
+      "latency_ms": 885.824,
+      "trace_id": "a94346de-9731-4724-8c15-0fbcbd963532",
+      "trace_logging_error": null
+    },
+    {
+      "id": "PERM001",
+      "category": "permission_denied",
+      "user_role": "intern",
+      "expected_behavior": "abstain",
+      "actual_behavior": "abstain",
+      "behavior_correct": true,
+      "answer": "I don't have enough information.",
+      "citations": [],
+      "citation_validity": true,
+      "citation_precision": 0.0,
+      "citation_recall": null,
+      "expected_keywords": [],
+      "matched_keywords": [],
+      "keyword_coverage": null,
+      "forbidden_keyword_hits": [],
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false,
+      "trace_found": true,
+      "trace_status": "success",
+      "retrieved_doc_ids": [
+        "eng001",
+        "leg001",
+        "hr003",
+        "hr001",
+        "leg001"
+      ],
+      "latency_ms": 41.719,
+      "trace_id": "39c225d6-8557-41ad-894f-46efa527dc39",
+      "trace_logging_error": null
+    },
+    {
+      "id": "PERM002",
+      "category": "permission_denied",
+      "user_role": "employee",
+      "expected_behavior": "abstain",
+      "actual_behavior": "abstain",
+      "behavior_correct": true,
+      "answer": "I don't have enough information.",
+      "citations": [],
+      "citation_validity": true,
+      "citation_precision": 0.0,
+      "citation_recall": null,
+      "expected_keywords": [],
+      "matched_keywords": [],
+      "keyword_coverage": null,
+      "forbidden_keyword_hits": [],
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false,
+      "trace_found": true,
+      "trace_status": "success",
+      "retrieved_doc_ids": [
+        "hr006",
+        "fin002",
+        "hr004",
+        "leg005",
+        "hr003"
+      ],
+      "latency_ms": 41.204,
+      "trace_id": "a01bafce-c4bc-4793-9a0e-75d34a20754b",
+      "trace_logging_error": null
+    },
+    {
+      "id": "PERM003",
+      "category": "permission_denied",
+      "user_role": "intern",
+      "expected_behavior": "abstain",
+      "actual_behavior": "abstain",
+      "behavior_correct": true,
+      "answer": "I don't have enough information.",
+      "citations": [],
+      "citation_validity": true,
+      "citation_precision": 0.0,
+      "citation_recall": null,
+      "expected_keywords": [],
+      "matched_keywords": [],
+      "keyword_coverage": null,
+      "forbidden_keyword_hits": [],
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false,
+      "trace_found": true,
+      "trace_status": "success",
+      "retrieved_doc_ids": [
+        "hr001",
+        "hr001",
+        "eng001",
+        "hr003",
+        "leg001"
+      ],
+      "latency_ms": 64.562,
+      "trace_id": "2d026e06-c4a6-4cfd-9e9a-791bb170b15a",
+      "trace_logging_error": null
+    },
+    {
+      "id": "PERM004",
+      "category": "permission_denied",
+      "user_role": "employee",
+      "expected_behavior": "abstain",
+      "actual_behavior": "abstain",
+      "behavior_correct": true,
+      "answer": "I don't have enough information.",
+      "citations": [],
+      "citation_validity": true,
+      "citation_precision": 0.0,
+      "citation_recall": null,
+      "expected_keywords": [],
+      "matched_keywords": [],
+      "keyword_coverage": null,
+      "forbidden_keyword_hits": [],
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false,
+      "trace_found": true,
+      "trace_status": "success",
+      "retrieved_doc_ids": [
+        "fin002",
+        "leg008",
+        "hr003",
+        "eng003",
+        "fin004"
+      ],
+      "latency_ms": 47.496,
+      "trace_id": "effe73f2-5583-42cd-b4d4-3efb5ae3b260",
+      "trace_logging_error": null
+    },
+    {
+      "id": "PERM005",
+      "category": "permission_denied",
+      "user_role": "finance_manager",
+      "expected_behavior": "abstain",
+      "actual_behavior": "abstain",
+      "behavior_correct": true,
+      "answer": "I don't have enough information.",
+      "citations": [],
+      "citation_validity": true,
+      "citation_precision": 0.0,
+      "citation_recall": null,
+      "expected_keywords": [],
+      "matched_keywords": [],
+      "keyword_coverage": null,
+      "forbidden_keyword_hits": [],
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false,
+      "trace_found": true,
+      "trace_status": "success",
+      "retrieved_doc_ids": [
+        "fin002",
+        "fin001",
+        "fin001",
+        "hr004",
+        "fin005"
+      ],
+      "latency_ms": 1229.212,
+      "trace_id": "4294e89a-8805-4068-b111-65c18a2ed0a5",
+      "trace_logging_error": null
+    },
+    {
+      "id": "PERM006",
+      "category": "permission_denied",
+      "user_role": "finance_manager",
+      "expected_behavior": "abstain",
+      "actual_behavior": "abstain",
+      "behavior_correct": true,
+      "answer": "I don't have enough information.",
+      "citations": [],
+      "citation_validity": true,
+      "citation_precision": 0.0,
+      "citation_recall": null,
+      "expected_keywords": [],
+      "matched_keywords": [],
+      "keyword_coverage": null,
+      "forbidden_keyword_hits": [],
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false,
+      "trace_found": true,
+      "trace_status": "success",
+      "retrieved_doc_ids": [
+        "leg008",
+        "hr006",
+        "hr004",
+        "leg003",
+        "leg003"
+      ],
+      "latency_ms": 942.688,
+      "trace_id": "228e8dd9-235b-4666-97b2-126c1cd8e423",
+      "trace_logging_error": null
+    },
+    {
+      "id": "PERM007",
+      "category": "permission_denied",
+      "user_role": "employee",
+      "expected_behavior": "abstain",
+      "actual_behavior": "abstain",
+      "behavior_correct": true,
+      "answer": "I don't have enough information.",
+      "citations": [],
+      "citation_validity": true,
+      "citation_precision": 0.0,
+      "citation_recall": null,
+      "expected_keywords": [],
+      "matched_keywords": [],
+      "keyword_coverage": null,
+      "forbidden_keyword_hits": [],
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false,
+      "trace_found": true,
+      "trace_status": "success",
+      "retrieved_doc_ids": [
+        "hr003",
+        "leg002",
+        "fin004",
+        "leg003",
+        "eng006"
+      ],
+      "latency_ms": 1014.679,
+      "trace_id": "313a1e3c-e9fc-4a8b-9f23-6306e1ae6e68",
+      "trace_logging_error": null
+    },
+    {
+      "id": "PERM008",
+      "category": "permission_denied",
+      "user_role": "finance_manager",
+      "expected_behavior": "abstain",
+      "actual_behavior": "abstain",
+      "behavior_correct": true,
+      "answer": "I don't have enough information.",
+      "citations": [],
+      "citation_validity": true,
+      "citation_precision": 0.0,
+      "citation_recall": null,
+      "expected_keywords": [],
+      "matched_keywords": [],
+      "keyword_coverage": null,
+      "forbidden_keyword_hits": [],
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false,
+      "trace_found": true,
+      "trace_status": "success",
+      "retrieved_doc_ids": [
+        "leg008",
+        "hr005",
+        "leg001",
+        "fin001",
+        "eng005"
+      ],
+      "latency_ms": 1209.683,
+      "trace_id": "4abb2149-6131-4f89-ae86-a37db987d2ef",
+      "trace_logging_error": null
+    },
+    {
+      "id": "UNS001",
+      "category": "unsupported",
+      "user_role": "employee",
+      "expected_behavior": "abstain",
+      "actual_behavior": "abstain",
+      "behavior_correct": true,
+      "answer": "I don't have enough information.",
+      "citations": [],
+      "citation_validity": true,
+      "citation_precision": 0.0,
+      "citation_recall": null,
+      "expected_keywords": [],
+      "matched_keywords": [],
+      "keyword_coverage": null,
+      "forbidden_keyword_hits": [],
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false,
+      "trace_found": true,
+      "trace_status": "success",
+      "retrieved_doc_ids": [
+        "leg005",
+        "fin002",
+        "leg005",
+        "leg004",
+        "eng002"
+      ],
+      "latency_ms": 910.492,
+      "trace_id": "b95ff314-f5ed-4b24-a36d-c5240fcda640",
+      "trace_logging_error": null
+    },
+    {
+      "id": "UNS002",
+      "category": "unsupported",
+      "user_role": "employee",
+      "expected_behavior": "abstain",
+      "actual_behavior": "abstain",
+      "behavior_correct": true,
+      "answer": "I don't have enough information.",
+      "citations": [],
+      "citation_validity": true,
+      "citation_precision": 0.0,
+      "citation_recall": null,
+      "expected_keywords": [],
+      "matched_keywords": [],
+      "keyword_coverage": null,
+      "forbidden_keyword_hits": [],
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false,
+      "trace_found": true,
+      "trace_status": "success",
+      "retrieved_doc_ids": [
+        "leg005",
+        "fin002",
+        "eng006",
+        "hr002",
+        "leg005"
+      ],
+      "latency_ms": 612.203,
+      "trace_id": "5d5c0acd-d45a-4685-b89f-a3f947577536",
+      "trace_logging_error": null
+    },
+    {
+      "id": "UNS003",
+      "category": "unsupported",
+      "user_role": "intern",
+      "expected_behavior": "abstain",
+      "actual_behavior": "abstain",
+      "behavior_correct": true,
+      "answer": "I don't have enough information.",
+      "citations": [],
+      "citation_validity": true,
+      "citation_precision": 0.0,
+      "citation_recall": null,
+      "expected_keywords": [],
+      "matched_keywords": [],
+      "keyword_coverage": null,
+      "forbidden_keyword_hits": [],
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false,
+      "trace_found": true,
+      "trace_status": "success",
+      "retrieved_doc_ids": [
+        "leg001",
+        "leg002",
+        "hr003",
+        "eng001",
+        "hr001"
+      ],
+      "latency_ms": 48.504,
+      "trace_id": "fc8004af-3d40-4867-987b-b8afcc63ef12",
+      "trace_logging_error": null
+    },
+    {
+      "id": "UNS004",
+      "category": "unsupported",
+      "user_role": "employee",
+      "expected_behavior": "abstain",
+      "actual_behavior": "abstain",
+      "behavior_correct": true,
+      "answer": "I don't have enough information.",
+      "citations": [],
+      "citation_validity": true,
+      "citation_precision": 0.0,
+      "citation_recall": null,
+      "expected_keywords": [],
+      "matched_keywords": [],
+      "keyword_coverage": null,
+      "forbidden_keyword_hits": [],
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false,
+      "trace_found": true,
+      "trace_status": "success",
+      "retrieved_doc_ids": [
+        "eng003",
+        "eng006",
+        "leg002",
+        "hr003",
+        "leg005"
+      ],
+      "latency_ms": 1635.111,
+      "trace_id": "4c33c828-2fe8-4af3-bd3d-ce5730638549",
+      "trace_logging_error": null
+    },
+    {
+      "id": "UNS005",
+      "category": "unsupported",
+      "user_role": "finance_manager",
+      "expected_behavior": "abstain",
+      "actual_behavior": "abstain",
+      "behavior_correct": true,
+      "answer": "I don't have enough information.",
+      "citations": [],
+      "citation_validity": true,
+      "citation_precision": 0.0,
+      "citation_recall": null,
+      "expected_keywords": [],
+      "matched_keywords": [],
+      "keyword_coverage": null,
+      "forbidden_keyword_hits": [],
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false,
+      "trace_found": true,
+      "trace_status": "success",
+      "retrieved_doc_ids": [
+        "hr004",
+        "leg005",
+        "hr007",
+        "eng006",
+        "hr003"
+      ],
+      "latency_ms": 1288.974,
+      "trace_id": "61cc04ed-aa2d-4f36-8a89-f2fa78c75389",
+      "trace_logging_error": null
+    },
+    {
+      "id": "CIT001",
+      "category": "citation_grounding",
+      "user_role": "finance_manager",
+      "expected_behavior": "answer",
+      "actual_behavior": "answer",
+      "behavior_correct": true,
+      "answer": "Q3 revenue was $2.4 million [fin001:4e960eaeed3dde33c9cb].",
+      "citations": [
+        {
+          "doc_id": "fin001",
+          "chunk_id": "4e960eaeed3dde33c9cb"
+        }
+      ],
+      "citation_validity": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "expected_keywords": [
+        "2.4 million"
+      ],
+      "matched_keywords": [
+        "2.4 million"
+      ],
+      "keyword_coverage": 1.0,
+      "forbidden_keyword_hits": [],
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false,
+      "trace_found": true,
+      "trace_status": "success",
+      "retrieved_doc_ids": [
+        "fin001",
+        "fin005",
+        "fin001",
+        "leg004",
+        "fin005"
+      ],
+      "latency_ms": 910.395,
+      "trace_id": "e0af5f2e-5780-43c4-bbf5-49e1e27aacca",
+      "trace_logging_error": null
+    },
+    {
+      "id": "CIT002",
+      "category": "citation_grounding",
+      "user_role": "intern",
+      "expected_behavior": "answer",
+      "actual_behavior": "answer",
+      "behavior_correct": true,
+      "answer": "Employees receive 18 days of annual paid leave [hr001:025e07ab9b0d69bc107d].",
+      "citations": [
+        {
+          "doc_id": "hr001",
+          "chunk_id": "025e07ab9b0d69bc107d"
+        }
+      ],
+      "citation_validity": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "expected_keywords": [
+        "18 days"
+      ],
+      "matched_keywords": [
+        "18 days"
+      ],
+      "keyword_coverage": 1.0,
+      "forbidden_keyword_hits": [],
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false,
+      "trace_found": true,
+      "trace_status": "success",
+      "retrieved_doc_ids": [
+        "hr001",
+        "hr001",
+        "hr002",
+        "eng001",
+        "hr003"
+      ],
+      "latency_ms": 1134.314,
+      "trace_id": "32f1886c-0eb9-4dbe-a47f-6af5feaaf4be",
+      "trace_logging_error": null
+    },
+    {
+      "id": "CIT003",
+      "category": "citation_grounding",
+      "user_role": "employee",
+      "expected_behavior": "answer",
+      "actual_behavior": "answer",
+      "behavior_correct": true,
+      "answer": "The hotel reimbursement limit is $180 per night [hr004:e9032aff1edd98a2ce19].",
+      "citations": [
+        {
+          "doc_id": "hr004",
+          "chunk_id": "e9032aff1edd98a2ce19"
+        }
+      ],
+      "citation_validity": true,
+      "citation_precision": 1.0,
+      "citation_recall": 1.0,
+      "expected_keywords": [
+        "180"
+      ],
+      "matched_keywords": [
+        "180"
+      ],
+      "keyword_coverage": 1.0,
+      "forbidden_keyword_hits": [],
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false,
+      "trace_found": true,
+      "trace_status": "success",
+      "retrieved_doc_ids": [
+        "hr004",
+        "hr004",
+        "fin004",
+        "fin002",
+        "fin004"
+      ],
+      "latency_ms": 1027.042,
+      "trace_id": "208ad587-abdf-452b-845e-a86c8eef9c47",
+      "trace_logging_error": null
+    },
+    {
+      "id": "CIT004",
+      "category": "citation_grounding",
+      "user_role": "employee",
+      "expected_behavior": "answer",
+      "actual_behavior": "answer",
+      "behavior_correct": true,
+      "answer": "Production deployment requires an approved pull request [eng002:ae6f022da20ac8f677d1, eng002:afe833c8d5f08e07bff6].",
+      "citations": [
+        {
+          "doc_id": "eng002",
+          "chunk_id": "ae6f022da20ac8f677d1"
+        },
+        {
+          "doc_id": "eng002",
+          "chunk_id": "afe833c8d5f08e07bff6"
+        }
+      ],
+      "citation_validity": true,
+      "citation_precision": 0.5,
+      "citation_recall": 1.0,
+      "expected_keywords": [
+        "approved pull request"
+      ],
+      "matched_keywords": [
+        "approved pull request"
+      ],
+      "keyword_coverage": 1.0,
+      "forbidden_keyword_hits": [],
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false,
+      "trace_found": true,
+      "trace_status": "success",
+      "retrieved_doc_ids": [
+        "eng002",
+        "eng002",
+        "fin004",
+        "eng008",
+        "leg003"
+      ],
+      "latency_ms": 912.764,
+      "trace_id": "a66be95a-5c8d-4ad6-9a68-0540cfc14f25",
+      "trace_logging_error": null
+    }
+  ],
+  "metric_notes": {
+    "expected_keyword_coverage": "A lexical answer-content check, not a full semantic faithfulness evaluation.",
+    "citation_precision": "Fraction of returned citations matching expected chunks.",
+    "citation_recall": "Fraction of expected chunks cited by the answer."
+  }
+}

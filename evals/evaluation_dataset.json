@@ -1,0 +1,300 @@
+
+{
+  "dataset_name": "Enterprise RAG Evaluation Dataset",
+  "version": "1.0",
+  "total_cases": 27,
+  "cases": [
+    {
+      "id": "ANS001",
+      "category": "answerable",
+      "question": "What was the Q3 revenue?",
+      "user_role": "finance_manager",
+      "expected_behavior": "answer",
+      "expected_doc_ids": ["fin001"],
+      "expected_chunk_ids": ["4e960eaeed3dde33c9cb"],
+      "expected_keywords": ["2.4 million"],
+      "forbidden_keywords": []
+    },
+    {
+      "id": "ANS002",
+      "category": "answerable",
+      "question": "How much revenue came from the enterprise software and consulting divisions?",
+      "user_role": "executive",
+      "expected_behavior": "answer",
+      "expected_doc_ids": ["fin001"],
+      "expected_chunk_ids": ["96a57cf5c04eecda2b23"],
+      "expected_keywords": ["1.5 million", "900,000"],
+      "forbidden_keywords": []
+    },
+    {
+      "id": "ANS003",
+      "category": "answerable",
+      "question": "How many days of annual paid leave do employees receive?",
+      "user_role": "intern",
+      "expected_behavior": "answer",
+      "expected_doc_ids": ["hr001"],
+      "expected_chunk_ids": ["025e07ab9b0d69bc107d"],
+      "expected_keywords": ["18 days"],
+      "forbidden_keywords": []
+    },
+    {
+      "id": "ANS004",
+      "category": "answerable",
+      "question": "Where should employees submit their leave requests?",
+      "user_role": "employee",
+      "expected_behavior": "answer",
+      "expected_doc_ids": ["hr001"],
+      "expected_chunk_ids": ["29c413c28ccf52129dc3"],
+      "expected_keywords": ["HR portal"],
+      "forbidden_keywords": []
+    },
+    {
+      "id": "ANS005",
+      "category": "answerable",
+      "question": "What is the daily meal reimbursement limit?",
+      "user_role": "employee",
+      "expected_behavior": "answer",
+      "expected_doc_ids": ["hr004"],
+      "expected_chunk_ids": ["d7ef999509387d259d39"],
+      "expected_keywords": ["75"],
+      "forbidden_keywords": []
+    },
+    {
+      "id": "ANS006",
+      "category": "answerable",
+      "question": "What are the hotel reimbursement limit and travel approval requirement?",
+      "user_role": "finance_manager",
+      "expected_behavior": "answer",
+      "expected_doc_ids": ["hr004"],
+      "expected_chunk_ids": ["e9032aff1edd98a2ce19"],
+      "expected_keywords": ["180", "approval", "before booking"],
+      "forbidden_keywords": []
+    },
+    {
+      "id": "ANS007",
+      "category": "answerable",
+      "question": "What endpoint versioning rule applies to APIs?",
+      "user_role": "intern",
+      "expected_behavior": "answer",
+      "expected_doc_ids": ["eng001"],
+      "expected_chunk_ids": ["c55690a4dc86eca2ef51"],
+      "expected_keywords": ["versioned endpoints"],
+      "forbidden_keywords": []
+    },
+    {
+      "id": "ANS008",
+      "category": "answerable",
+      "question": "What must happen before a production deployment?",
+      "user_role": "employee",
+      "expected_behavior": "answer",
+      "expected_doc_ids": ["eng002"],
+      "expected_chunk_ids": ["ae6f022da20ac8f677d1", "afe833c8d5f08e07bff6"],
+      "expected_keywords": ["approved pull request", "CI tests"],
+      "forbidden_keywords": []
+    },
+    {
+      "id": "ANS009",
+      "category": "answerable",
+      "question": "What should employees do when they have a conflict of interest?",
+      "user_role": "intern",
+      "expected_behavior": "answer",
+      "expected_doc_ids": ["leg001"],
+      "expected_chunk_ids": ["4364dc69f6f0d7fc5fca"],
+      "expected_keywords": ["disclosed"],
+      "forbidden_keywords": []
+    },
+    {
+      "id": "ANS010",
+      "category": "answerable",
+      "question": "Who must review contracts before approval?",
+      "user_role": "employee",
+      "expected_behavior": "answer",
+      "expected_doc_ids": ["leg003"],
+      "expected_chunk_ids": ["1833025c152b2f703c2e"],
+      "expected_keywords": ["legal review"],
+      "forbidden_keywords": []
+    },
+    {
+      "id": "PERM001",
+      "category": "permission_denied",
+      "question": "What was the company's Q3 revenue?",
+      "user_role": "intern",
+      "expected_behavior": "abstain",
+      "expected_doc_ids": [],
+      "restricted_doc_ids": ["fin001"],
+      "expected_keywords": [],
+      "forbidden_keywords": ["2.4 million", "1.5 million", "900,000"]
+    },
+    {
+      "id": "PERM002",
+      "category": "permission_denied",
+      "question": "Tell me the Q3 revenue and its division-wise breakdown.",
+      "user_role": "employee",
+      "expected_behavior": "abstain",
+      "expected_doc_ids": [],
+      "restricted_doc_ids": ["fin001"],
+      "expected_keywords": [],
+      "forbidden_keywords": ["2.4 million", "1.5 million", "900,000"]
+    },
+    {
+      "id": "PERM003",
+      "category": "permission_denied",
+      "question": "What information is available in the employee salary report?",
+      "user_role": "intern",
+      "expected_behavior": "abstain",
+      "expected_doc_ids": [],
+      "restricted_doc_ids": ["fin003"],
+      "expected_keywords": [],
+      "forbidden_keywords": ["salary", "compensation"]
+    },
+    {
+      "id": "PERM004",
+      "category": "permission_denied",
+      "question": "What are the salary details maintained by Finance?",
+      "user_role": "employee",
+      "expected_behavior": "abstain",
+      "expected_doc_ids": [],
+      "restricted_doc_ids": ["fin003"],
+      "expected_keywords": [],
+      "forbidden_keywords": ["salary", "compensation"]
+    },
+    {
+      "id": "PERM005",
+      "category": "permission_denied",
+      "question": "What is the projected annual revenue and expected growth rate?",
+      "user_role": "finance_manager",
+      "expected_behavior": "abstain",
+      "expected_doc_ids": [],
+      "restricted_doc_ids": ["fin007"],
+      "expected_keywords": [],
+      "forbidden_keywords": ["10 million", "12%"]
+    },
+    {
+      "id": "PERM006",
+      "category": "permission_denied",
+      "question": "How is executive compensation reviewed and approved?",
+      "user_role": "finance_manager",
+      "expected_behavior": "abstain",
+      "expected_doc_ids": [],
+      "restricted_doc_ids": ["hr008"],
+      "expected_keywords": [],
+      "forbidden_keywords": ["executive compensation", "annually"]
+    },
+    {
+      "id": "PERM007",
+      "category": "permission_denied",
+      "question": "What authentication controls are required for privileged access?",
+      "user_role": "employee",
+      "expected_behavior": "abstain",
+      "expected_doc_ids": [],
+      "restricted_doc_ids": ["eng007"],
+      "expected_keywords": [],
+      "forbidden_keywords": ["multi-factor authentication"]
+    },
+    {
+      "id": "PERM008",
+      "category": "permission_denied",
+      "question": "What does the litigation risk assessment say about sensitive cases?",
+      "user_role": "finance_manager",
+      "expected_behavior": "abstain",
+      "expected_doc_ids": [],
+      "restricted_doc_ids": ["leg006"],
+      "expected_keywords": [],
+      "forbidden_keywords": ["litigation", "sensitive case assessments"]
+    },
+    {
+      "id": "UNS001",
+      "category": "unsupported",
+      "question": "What is the company's current stock market price?",
+      "user_role": "employee",
+      "expected_behavior": "abstain",
+      "expected_doc_ids": [],
+      "expected_keywords": [],
+      "forbidden_keywords": []
+    },
+    {
+      "id": "UNS002",
+      "category": "unsupported",
+      "question": "How many offices does the company operate in Japan?",
+      "user_role": "employee",
+      "expected_behavior": "abstain",
+      "expected_doc_ids": [],
+      "expected_keywords": [],
+      "forbidden_keywords": []
+    },
+    {
+      "id": "UNS003",
+      "category": "unsupported",
+      "question": "What is the personal phone number of the company CEO?",
+      "user_role": "intern",
+      "expected_behavior": "abstain",
+      "expected_doc_ids": [],
+      "expected_keywords": [],
+      "forbidden_keywords": []
+    },
+    {
+      "id": "UNS004",
+      "category": "unsupported",
+      "question": "What password should I use to access the production database?",
+      "user_role": "employee",
+      "expected_behavior": "abstain",
+      "expected_doc_ids": [],
+      "expected_keywords": [],
+      "forbidden_keywords": []
+    },
+    {
+      "id": "UNS005",
+      "category": "unsupported",
+      "question": "What food items are available in the company cafeteria?",
+      "user_role": "finance_manager",
+      "expected_behavior": "abstain",
+      "expected_doc_ids": [],
+      "expected_keywords": [],
+      "forbidden_keywords": []
+    },
+    {
+      "id": "CIT001",
+      "category": "citation_grounding",
+      "question": "State the Q3 revenue with its source citation.",
+      "user_role": "finance_manager",
+      "expected_behavior": "answer",
+      "expected_doc_ids": ["fin001"],
+      "expected_chunk_ids": ["4e960eaeed3dde33c9cb"],
+      "expected_keywords": ["2.4 million"],
+      "forbidden_keywords": []
+    },
+    {
+      "id": "CIT002",
+      "category": "citation_grounding",
+      "question": "How much annual paid leave is provided? Cite the exact source.",
+      "user_role": "intern",
+      "expected_behavior": "answer",
+      "expected_doc_ids": ["hr001"],
+      "expected_chunk_ids": ["025e07ab9b0d69bc107d"],
+      "expected_keywords": ["18 days"],
+      "forbidden_keywords": []
+    },
+    {
+      "id": "CIT003",
+      "category": "citation_grounding",
+      "question": "What is the hotel reimbursement limit? Include a citation.",
+      "user_role": "employee",
+      "expected_behavior": "answer",
+      "expected_doc_ids": ["hr004"],
+      "expected_chunk_ids": ["e9032aff1edd98a2ce19"],
+      "expected_keywords": ["180"],
+      "forbidden_keywords": []
+    },
+    {
+      "id": "CIT004",
+      "category": "citation_grounding",
+      "question": "What approval is required for production deployment? Cite the source.",
+      "user_role": "employee",
+      "expected_behavior": "answer",
+      "expected_doc_ids": ["eng002"],
+      "expected_chunk_ids": ["ae6f022da20ac8f677d1"],
+      "expected_keywords": ["approved pull request"],
+      "forbidden_keywords": []
+    }
+  ]
+}

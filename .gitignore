@@ -1,0 +1,48 @@
+# Environment variables
+.env
+.env.*
+
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Vector database
+storage/chroma/
+
+# Index files
+storage/indexes/*.pkl
+
+# Logs and traces
+traces/*.json
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing
+.pytest_cache/
+.coverage
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated indexes
+storage/indexes/*.jsonl
+
+# Generated traces
+traces/*.jsonl
+traces/*.log
+
+# Temporary and backup files
+*.backup
+
+# Generated ingestion output
+storage/indexes/ingestion_errors.json

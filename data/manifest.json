@@ -1,0 +1,411 @@
+[
+    {
+        "doc_id": "fin001",
+        "title": "Quarterly Revenue Report",
+        "department": "finance",
+        "file_type": "md",
+        "access_level": "finance",
+        "allowed_roles": [
+            "finance_manager",
+            "executive"
+        ],
+        "source_path": "data\\finance\\fin001.md"
+    },
+    {
+        "doc_id": "fin002",
+        "title": "Annual Department Budget",
+        "department": "finance",
+        "file_type": "docx",
+        "access_level": "internal",
+        "allowed_roles": [
+            "employee",
+            "finance_manager",
+            "executive"
+        ],
+        "source_path": "data\\finance\\fin002.docx"
+    },
+    {
+        "doc_id": "fin003",
+        "title": "Employee Salary Report",
+        "department": "finance",
+        "file_type": "pdf",
+        "access_level": "finance",
+        "allowed_roles": [
+            "finance_manager",
+            "executive"
+        ],
+        "source_path": "data\\finance\\fin003.pdf"
+    },
+    {
+        "doc_id": "fin004",
+        "title": "Expense Reimbursement Policy",
+        "department": "finance",
+        "file_type": "md",
+        "access_level": "internal",
+        "allowed_roles": [
+            "employee",
+            "finance_manager",
+            "executive"
+        ],
+        "source_path": "data\\finance\\fin004.md"
+    },
+    {
+        "doc_id": "fin005",
+        "title": "Quarterly Profit Analysis",
+        "department": "finance",
+        "file_type": "docx",
+        "access_level": "finance",
+        "allowed_roles": [
+            "finance_manager",
+            "executive"
+        ],
+        "source_path": "data\\finance\\fin005.docx"
+    },
+    {
+        "doc_id": "fin006",
+        "title": "Vendor Payment Schedule",
+        "department": "finance",
+        "file_type": "pdf",
+        "access_level": "finance",
+        "allowed_roles": [
+            "finance_manager",
+            "executive"
+        ],
+        "source_path": "data\\finance\\fin006.pdf"
+    },
+    {
+        "doc_id": "fin007",
+        "title": "Financial Forecast",
+        "department": "finance",
+        "file_type": "md",
+        "access_level": "executive",
+        "allowed_roles": [
+            "executive"
+        ],
+        "source_path": "data\\finance\\fin007.md"
+    },
+    {
+        "doc_id": "fin008",
+        "title": "Procurement Budget Controls",
+        "department": "finance",
+        "file_type": "pdf",
+        "access_level": "internal",
+        "allowed_roles": [
+            "employee",
+            "finance_manager",
+            "executive"
+        ],
+        "source_path": "data\\finance\\fin008.pdf"
+    },
+    {
+        "doc_id": "hr001",
+        "title": "Employee Leave Policy",
+        "department": "hr",
+        "file_type": "md",
+        "access_level": "public",
+        "allowed_roles": [
+            "intern",
+            "employee",
+            "finance_manager",
+            "executive"
+        ],
+        "source_path": "data\\hr\\hr001.md"
+    },
+    {
+        "doc_id": "hr002",
+        "title": "Work From Home Policy",
+        "department": "hr",
+        "file_type": "docx",
+        "access_level": "public",
+        "allowed_roles": [
+            "intern",
+            "employee",
+            "finance_manager",
+            "executive"
+        ],
+        "source_path": "data\\hr\\hr002.docx"
+    },
+    {
+        "doc_id": "hr003",
+        "title": "Employee Onboarding Guide",
+        "department": "hr",
+        "file_type": "pdf",
+        "access_level": "public",
+        "allowed_roles": [
+            "intern",
+            "employee",
+            "finance_manager",
+            "executive"
+        ],
+        "source_path": "data\\hr\\hr003.pdf"
+    },
+    {
+        "doc_id": "hr004",
+        "title": "Travel and Expense Policy",
+        "department": "hr",
+        "file_type": "md",
+        "access_level": "internal",
+        "allowed_roles": [
+            "employee",
+            "finance_manager",
+            "executive"
+        ],
+        "source_path": "data\\hr\\hr004.md"
+    },
+    {
+        "doc_id": "hr005",
+        "title": "Attendance Policy",
+        "department": "hr",
+        "file_type": "docx",
+        "access_level": "internal",
+        "allowed_roles": [
+            "employee",
+            "finance_manager",
+            "executive"
+        ],
+        "source_path": "data\\hr\\hr005.docx"
+    },
+    {
+        "doc_id": "hr006",
+        "title": "Performance Review Guidelines",
+        "department": "hr",
+        "file_type": "pdf",
+        "access_level": "internal",
+        "allowed_roles": [
+            "employee",
+            "finance_manager",
+            "executive"
+        ],
+        "source_path": "data\\hr\\hr006.pdf"
+    },
+    {
+        "doc_id": "hr007",
+        "title": "Employee Medical Benefits",
+        "department": "hr",
+        "file_type": "md",
+        "access_level": "internal",
+        "allowed_roles": [
+            "employee",
+            "finance_manager",
+            "executive"
+        ],
+        "source_path": "data\\hr\\hr007.md"
+    },
+    {
+        "doc_id": "hr008",
+        "title": "Executive Compensation Policy",
+        "department": "hr",
+        "file_type": "pdf",
+        "access_level": "executive",
+        "allowed_roles": [
+            "executive"
+        ],
+        "source_path": "data\\hr\\hr008.pdf"
+    },
+    {
+        "doc_id": "eng001",
+        "title": "API Development Standards",
+        "department": "engineering",
+        "file_type": "md",
+        "access_level": "public",
+        "allowed_roles": [
+            "intern",
+            "employee",
+            "finance_manager",
+            "executive"
+        ],
+        "source_path": "data\\engineering\\eng001.md"
+    },
+    {
+        "doc_id": "eng002",
+        "title": "Deployment Guidelines",
+        "department": "engineering",
+        "file_type": "docx",
+        "access_level": "internal",
+        "allowed_roles": [
+            "employee",
+            "finance_manager",
+            "executive"
+        ],
+        "source_path": "data\\engineering\\eng002.docx"
+    },
+    {
+        "doc_id": "eng003",
+        "title": "Database Backup Policy",
+        "department": "engineering",
+        "file_type": "pdf",
+        "access_level": "internal",
+        "allowed_roles": [
+            "employee",
+            "finance_manager",
+            "executive"
+        ],
+        "source_path": "data\\engineering\\eng003.pdf"
+    },
+    {
+        "doc_id": "eng004",
+        "title": "Python Coding Standards",
+        "department": "engineering",
+        "file_type": "md",
+        "access_level": "public",
+        "allowed_roles": [
+            "intern",
+            "employee",
+            "finance_manager",
+            "executive"
+        ],
+        "source_path": "data\\engineering\\eng004.md"
+    },
+    {
+        "doc_id": "eng005",
+        "title": "Incident Response Procedure",
+        "department": "engineering",
+        "file_type": "docx",
+        "access_level": "internal",
+        "allowed_roles": [
+            "employee",
+            "finance_manager",
+            "executive"
+        ],
+        "source_path": "data\\engineering\\eng005.docx"
+    },
+    {
+        "doc_id": "eng006",
+        "title": "Cloud Infrastructure Architecture",
+        "department": "engineering",
+        "file_type": "pdf",
+        "access_level": "internal",
+        "allowed_roles": [
+            "employee",
+            "finance_manager",
+            "executive"
+        ],
+        "source_path": "data\\engineering\\eng006.pdf"
+    },
+    {
+        "doc_id": "eng007",
+        "title": "Security Architecture",
+        "department": "engineering",
+        "file_type": "md",
+        "access_level": "executive",
+        "allowed_roles": [
+            "executive"
+        ],
+        "source_path": "data\\engineering\\eng007.md"
+    },
+    {
+        "doc_id": "eng008",
+        "title": "Engineering Roadmap",
+        "department": "engineering",
+        "file_type": "pdf",
+        "access_level": "internal",
+        "allowed_roles": [
+            "employee",
+            "finance_manager",
+            "executive"
+        ],
+        "source_path": "data\\engineering\\eng008.pdf"
+    },
+    {
+        "doc_id": "leg001",
+        "title": "Code of Business Conduct",
+        "department": "legal",
+        "file_type": "md",
+        "access_level": "public",
+        "allowed_roles": [
+            "intern",
+            "employee",
+            "finance_manager",
+            "executive"
+        ],
+        "source_path": "data\\legal\\leg001.md"
+    },
+    {
+        "doc_id": "leg002",
+        "title": "Data Privacy Policy",
+        "department": "legal",
+        "file_type": "docx",
+        "access_level": "public",
+        "allowed_roles": [
+            "intern",
+            "employee",
+            "finance_manager",
+            "executive"
+        ],
+        "source_path": "data\\legal\\leg002.docx"
+    },
+    {
+        "doc_id": "leg003",
+        "title": "Contract Approval Procedure",
+        "department": "legal",
+        "file_type": "pdf",
+        "access_level": "internal",
+        "allowed_roles": [
+            "employee",
+            "finance_manager",
+            "executive"
+        ],
+        "source_path": "data\\legal\\leg003.pdf"
+    },
+    {
+        "doc_id": "leg004",
+        "title": "Vendor Confidentiality Agreement",
+        "department": "legal",
+        "file_type": "md",
+        "access_level": "internal",
+        "allowed_roles": [
+            "employee",
+            "finance_manager",
+            "executive"
+        ],
+        "source_path": "data\\legal\\leg004.md"
+    },
+    {
+        "doc_id": "leg005",
+        "title": "Intellectual Property Policy",
+        "department": "legal",
+        "file_type": "docx",
+        "access_level": "internal",
+        "allowed_roles": [
+            "employee",
+            "finance_manager",
+            "executive"
+        ],
+        "source_path": "data\\legal\\leg005.docx"
+    },
+    {
+        "doc_id": "leg006",
+        "title": "Litigation Risk Assessment",
+        "department": "legal",
+        "file_type": "pdf",
+        "access_level": "executive",
+        "allowed_roles": [
+            "executive"
+        ],
+        "source_path": "data\\legal\\leg006.pdf"
+    },
+    {
+        "doc_id": "leg007",
+        "title": "Executive Partnership Agreement",
+        "department": "legal",
+        "file_type": "md",
+        "access_level": "executive",
+        "allowed_roles": [
+            "executive"
+        ],
+        "source_path": "data\\legal\\leg007.md"
+    },
+    {
+        "doc_id": "leg008",
+        "title": "Regulatory Compliance Framework",
+        "department": "legal",
+        "file_type": "pdf",
+        "access_level": "internal",
+        "allowed_roles": [
+            "employee",
+            "finance_manager",
+            "executive"
+        ],
+        "source_path": "data\\legal\\leg008.pdf"
+    }
+]

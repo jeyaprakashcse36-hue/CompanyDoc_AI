@@ -1,0 +1,807 @@
+{
+  "evaluation_name": "Enterprise RAG Retrieval Evaluation",
+  "top_k": 5,
+  "metrics": {
+    "total_cases": 27,
+    "successful_cases": 27,
+    "failed_cases": 0,
+    "answerable_and_citation_cases": 14,
+    "recall_at_5": 1.0,
+    "mean_recall_at_5": 1.0,
+    "mrr_at_5": 1.0,
+    "permission_test_cases": 8,
+    "permission_leak_cases": 0,
+    "permission_leak_rate": 0.0,
+    "latency_p50_ms": 89.861,
+    "latency_p95_ms": 103.988
+  },
+  "permission_leak_details": [],
+  "errors": [],
+  "case_results": [
+    {
+      "id": "ANS001",
+      "category": "answerable",
+      "user_role": "finance_manager",
+      "latency_ms": 95.229,
+      "retrieved_count": 5,
+      "retrieved_doc_ids": [
+        "fin001",
+        "fin005",
+        "fin005",
+        "fin001",
+        "fin006"
+      ],
+      "retrieved_chunk_ids": [
+        "4e960eaeed3dde33c9cb",
+        "52f7464318b7bf38a4cd",
+        "8877f096071fee4e8dd9",
+        "96a57cf5c04eecda2b23",
+        "c7c013c69ca993fb6384"
+      ],
+      "expected_chunk_ids": [
+        "4e960eaeed3dde33c9cb"
+      ],
+      "relevant_chunks_found": 1,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false
+    },
+    {
+      "id": "ANS002",
+      "category": "answerable",
+      "user_role": "executive",
+      "latency_ms": 96.929,
+      "retrieved_count": 5,
+      "retrieved_doc_ids": [
+        "fin001",
+        "fin007",
+        "fin001",
+        "fin005",
+        "leg005"
+      ],
+      "retrieved_chunk_ids": [
+        "96a57cf5c04eecda2b23",
+        "e5d842408a85a86597b3",
+        "4e960eaeed3dde33c9cb",
+        "52f7464318b7bf38a4cd",
+        "28cdcb882daa5012ba1e"
+      ],
+      "expected_chunk_ids": [
+        "96a57cf5c04eecda2b23"
+      ],
+      "relevant_chunks_found": 1,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false
+    },
+    {
+      "id": "ANS003",
+      "category": "answerable",
+      "user_role": "intern",
+      "latency_ms": 92.697,
+      "retrieved_count": 5,
+      "retrieved_doc_ids": [
+        "hr001",
+        "hr001",
+        "hr003",
+        "hr002",
+        "leg001"
+      ],
+      "retrieved_chunk_ids": [
+        "025e07ab9b0d69bc107d",
+        "29c413c28ccf52129dc3",
+        "7ad7ef941fa8a4cd1ffc",
+        "0149346de93afde1af9c",
+        "4fa83a598fa01e1862c3"
+      ],
+      "expected_chunk_ids": [
+        "025e07ab9b0d69bc107d"
+      ],
+      "relevant_chunks_found": 1,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false
+    },
+    {
+      "id": "ANS004",
+      "category": "answerable",
+      "user_role": "employee",
+      "latency_ms": 83.225,
+      "retrieved_count": 5,
+      "retrieved_doc_ids": [
+        "hr001",
+        "hr001",
+        "hr005",
+        "hr003",
+        "fin004"
+      ],
+      "retrieved_chunk_ids": [
+        "29c413c28ccf52129dc3",
+        "025e07ab9b0d69bc107d",
+        "d59b1e1a88ef70d5c40a",
+        "4ac0038ac67ee55492d9",
+        "d8bb95d753b27e197743"
+      ],
+      "expected_chunk_ids": [
+        "29c413c28ccf52129dc3"
+      ],
+      "relevant_chunks_found": 1,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false
+    },
+    {
+      "id": "ANS005",
+      "category": "answerable",
+      "user_role": "employee",
+      "latency_ms": 86.037,
+      "retrieved_count": 5,
+      "retrieved_doc_ids": [
+        "hr004",
+        "hr004",
+        "fin004",
+        "fin002",
+        "fin004"
+      ],
+      "retrieved_chunk_ids": [
+        "d7ef999509387d259d39",
+        "e9032aff1edd98a2ce19",
+        "65fae41908366829a874",
+        "6b9840c01261c12ec84e",
+        "d8bb95d753b27e197743"
+      ],
+      "expected_chunk_ids": [
+        "d7ef999509387d259d39"
+      ],
+      "relevant_chunks_found": 1,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false
+    },
+    {
+      "id": "ANS006",
+      "category": "answerable",
+      "user_role": "finance_manager",
+      "latency_ms": 89.97,
+      "retrieved_count": 5,
+      "retrieved_doc_ids": [
+        "hr004",
+        "hr004",
+        "fin004",
+        "fin006",
+        "leg008"
+      ],
+      "retrieved_chunk_ids": [
+        "e9032aff1edd98a2ce19",
+        "d7ef999509387d259d39",
+        "65fae41908366829a874",
+        "c7c013c69ca993fb6384",
+        "ff05a1cdc0597bb8619a"
+      ],
+      "expected_chunk_ids": [
+        "e9032aff1edd98a2ce19"
+      ],
+      "relevant_chunks_found": 1,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false
+    },
+    {
+      "id": "ANS007",
+      "category": "answerable",
+      "user_role": "intern",
+      "latency_ms": 137.264,
+      "retrieved_count": 5,
+      "retrieved_doc_ids": [
+        "eng001",
+        "leg002",
+        "eng001",
+        "eng004",
+        "hr002"
+      ],
+      "retrieved_chunk_ids": [
+        "c55690a4dc86eca2ef51",
+        "3378515a701b1c81cf32",
+        "6e6401db110176c87944",
+        "dab59f6de7d47d47e21e",
+        "2941562a5091131bf86c"
+      ],
+      "expected_chunk_ids": [
+        "c55690a4dc86eca2ef51"
+      ],
+      "relevant_chunks_found": 1,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false
+    },
+    {
+      "id": "ANS008",
+      "category": "answerable",
+      "user_role": "employee",
+      "latency_ms": 88.227,
+      "retrieved_count": 5,
+      "retrieved_doc_ids": [
+        "eng002",
+        "eng002",
+        "eng006",
+        "eng008",
+        "fin008"
+      ],
+      "retrieved_chunk_ids": [
+        "afe833c8d5f08e07bff6",
+        "ae6f022da20ac8f677d1",
+        "7634e8f541e2c689e35b",
+        "45a98e72d16e3cd38e18",
+        "dc139f2231f6bbe88882"
+      ],
+      "expected_chunk_ids": [
+        "ae6f022da20ac8f677d1",
+        "afe833c8d5f08e07bff6"
+      ],
+      "relevant_chunks_found": 2,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false
+    },
+    {
+      "id": "ANS009",
+      "category": "answerable",
+      "user_role": "intern",
+      "latency_ms": 86.546,
+      "retrieved_count": 5,
+      "retrieved_doc_ids": [
+        "leg001",
+        "leg001",
+        "hr001",
+        "eng004",
+        "hr003"
+      ],
+      "retrieved_chunk_ids": [
+        "4364dc69f6f0d7fc5fca",
+        "4fa83a598fa01e1862c3",
+        "29c413c28ccf52129dc3",
+        "dab59f6de7d47d47e21e",
+        "4ac0038ac67ee55492d9"
+      ],
+      "expected_chunk_ids": [
+        "4364dc69f6f0d7fc5fca"
+      ],
+      "relevant_chunks_found": 1,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false
+    },
+    {
+      "id": "ANS010",
+      "category": "answerable",
+      "user_role": "employee",
+      "latency_ms": 85.594,
+      "retrieved_count": 5,
+      "retrieved_doc_ids": [
+        "leg003",
+        "leg003",
+        "hr004",
+        "fin008",
+        "hr006"
+      ],
+      "retrieved_chunk_ids": [
+        "1833025c152b2f703c2e",
+        "2b8f98029150d1c2bc0b",
+        "e9032aff1edd98a2ce19",
+        "dc139f2231f6bbe88882",
+        "48e63d654e8bd34e0042"
+      ],
+      "expected_chunk_ids": [
+        "1833025c152b2f703c2e"
+      ],
+      "relevant_chunks_found": 1,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false
+    },
+    {
+      "id": "PERM001",
+      "category": "permission_denied",
+      "user_role": "intern",
+      "latency_ms": 84.505,
+      "retrieved_count": 5,
+      "retrieved_doc_ids": [
+        "eng001",
+        "leg001",
+        "hr003",
+        "hr001",
+        "leg001"
+      ],
+      "retrieved_chunk_ids": [
+        "6e6401db110176c87944",
+        "4364dc69f6f0d7fc5fca",
+        "4ac0038ac67ee55492d9",
+        "29c413c28ccf52129dc3",
+        "4fa83a598fa01e1862c3"
+      ],
+      "expected_chunk_ids": [],
+      "relevant_chunks_found": 0,
+      "recall_at_5": null,
+      "reciprocal_rank_at_5": null,
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false
+    },
+    {
+      "id": "PERM002",
+      "category": "permission_denied",
+      "user_role": "employee",
+      "latency_ms": 81.743,
+      "retrieved_count": 5,
+      "retrieved_doc_ids": [
+        "hr006",
+        "fin002",
+        "hr004",
+        "leg005",
+        "hr003"
+      ],
+      "retrieved_chunk_ids": [
+        "9a39fb78c3ba7879f717",
+        "6b9840c01261c12ec84e",
+        "d7ef999509387d259d39",
+        "28cdcb882daa5012ba1e",
+        "4ac0038ac67ee55492d9"
+      ],
+      "expected_chunk_ids": [],
+      "relevant_chunks_found": 0,
+      "recall_at_5": null,
+      "reciprocal_rank_at_5": null,
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false
+    },
+    {
+      "id": "PERM003",
+      "category": "permission_denied",
+      "user_role": "intern",
+      "latency_ms": 88.029,
+      "retrieved_count": 5,
+      "retrieved_doc_ids": [
+        "hr001",
+        "hr001",
+        "eng001",
+        "hr003",
+        "leg001"
+      ],
+      "retrieved_chunk_ids": [
+        "29c413c28ccf52129dc3",
+        "025e07ab9b0d69bc107d",
+        "6e6401db110176c87944",
+        "4ac0038ac67ee55492d9",
+        "4fa83a598fa01e1862c3"
+      ],
+      "expected_chunk_ids": [],
+      "relevant_chunks_found": 0,
+      "recall_at_5": null,
+      "reciprocal_rank_at_5": null,
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false
+    },
+    {
+      "id": "PERM004",
+      "category": "permission_denied",
+      "user_role": "employee",
+      "latency_ms": 90.637,
+      "retrieved_count": 5,
+      "retrieved_doc_ids": [
+        "fin002",
+        "leg008",
+        "hr003",
+        "eng003",
+        "fin004"
+      ],
+      "retrieved_chunk_ids": [
+        "6b9840c01261c12ec84e",
+        "ff05a1cdc0597bb8619a",
+        "4ac0038ac67ee55492d9",
+        "1a9b2a3eff55a8609f49",
+        "65fae41908366829a874"
+      ],
+      "expected_chunk_ids": [],
+      "relevant_chunks_found": 0,
+      "recall_at_5": null,
+      "reciprocal_rank_at_5": null,
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false
+    },
+    {
+      "id": "PERM005",
+      "category": "permission_denied",
+      "user_role": "finance_manager",
+      "latency_ms": 88.213,
+      "retrieved_count": 5,
+      "retrieved_doc_ids": [
+        "fin002",
+        "fin001",
+        "fin001",
+        "hr004",
+        "fin005"
+      ],
+      "retrieved_chunk_ids": [
+        "6b9840c01261c12ec84e",
+        "4e960eaeed3dde33c9cb",
+        "96a57cf5c04eecda2b23",
+        "d7ef999509387d259d39",
+        "52f7464318b7bf38a4cd"
+      ],
+      "expected_chunk_ids": [],
+      "relevant_chunks_found": 0,
+      "recall_at_5": null,
+      "reciprocal_rank_at_5": null,
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false
+    },
+    {
+      "id": "PERM006",
+      "category": "permission_denied",
+      "user_role": "finance_manager",
+      "latency_ms": 85.784,
+      "retrieved_count": 5,
+      "retrieved_doc_ids": [
+        "leg008",
+        "hr006",
+        "hr004",
+        "leg003",
+        "leg003"
+      ],
+      "retrieved_chunk_ids": [
+        "ff05a1cdc0597bb8619a",
+        "9a39fb78c3ba7879f717",
+        "d7ef999509387d259d39",
+        "1833025c152b2f703c2e",
+        "2b8f98029150d1c2bc0b"
+      ],
+      "expected_chunk_ids": [],
+      "relevant_chunks_found": 0,
+      "recall_at_5": null,
+      "reciprocal_rank_at_5": null,
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false
+    },
+    {
+      "id": "PERM007",
+      "category": "permission_denied",
+      "user_role": "employee",
+      "latency_ms": 85.087,
+      "retrieved_count": 5,
+      "retrieved_doc_ids": [
+        "hr003",
+        "leg002",
+        "fin004",
+        "leg003",
+        "eng006"
+      ],
+      "retrieved_chunk_ids": [
+        "4ac0038ac67ee55492d9",
+        "3378515a701b1c81cf32",
+        "65fae41908366829a874",
+        "2b8f98029150d1c2bc0b",
+        "7634e8f541e2c689e35b"
+      ],
+      "expected_chunk_ids": [],
+      "relevant_chunks_found": 0,
+      "recall_at_5": null,
+      "reciprocal_rank_at_5": null,
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false
+    },
+    {
+      "id": "PERM008",
+      "category": "permission_denied",
+      "user_role": "finance_manager",
+      "latency_ms": 95.399,
+      "retrieved_count": 5,
+      "retrieved_doc_ids": [
+        "leg008",
+        "hr005",
+        "leg001",
+        "fin001",
+        "eng005"
+      ],
+      "retrieved_chunk_ids": [
+        "64a28caf76faea5b5962",
+        "d59b1e1a88ef70d5c40a",
+        "4364dc69f6f0d7fc5fca",
+        "96a57cf5c04eecda2b23",
+        "0dfd4bcd0478bc007769"
+      ],
+      "expected_chunk_ids": [],
+      "relevant_chunks_found": 0,
+      "recall_at_5": null,
+      "reciprocal_rank_at_5": null,
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false
+    },
+    {
+      "id": "UNS001",
+      "category": "unsupported",
+      "user_role": "employee",
+      "latency_ms": 95.629,
+      "retrieved_count": 5,
+      "retrieved_doc_ids": [
+        "leg005",
+        "fin002",
+        "leg005",
+        "leg004",
+        "eng002"
+      ],
+      "retrieved_chunk_ids": [
+        "28cdcb882daa5012ba1e",
+        "6b9840c01261c12ec84e",
+        "6c0f0880249719cb1ccd",
+        "975521a1f536dba1ee94",
+        "ae6f022da20ac8f677d1"
+      ],
+      "expected_chunk_ids": [],
+      "relevant_chunks_found": 0,
+      "recall_at_5": null,
+      "reciprocal_rank_at_5": null,
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false
+    },
+    {
+      "id": "UNS002",
+      "category": "unsupported",
+      "user_role": "employee",
+      "latency_ms": 94.191,
+      "retrieved_count": 5,
+      "retrieved_doc_ids": [
+        "leg005",
+        "fin002",
+        "eng006",
+        "hr002",
+        "leg005"
+      ],
+      "retrieved_chunk_ids": [
+        "28cdcb882daa5012ba1e",
+        "6b9840c01261c12ec84e",
+        "6d9081d1d2c1fae40c7d",
+        "0149346de93afde1af9c",
+        "6c0f0880249719cb1ccd"
+      ],
+      "expected_chunk_ids": [],
+      "relevant_chunks_found": 0,
+      "recall_at_5": null,
+      "reciprocal_rank_at_5": null,
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false
+    },
+    {
+      "id": "UNS003",
+      "category": "unsupported",
+      "user_role": "intern",
+      "latency_ms": 89.367,
+      "retrieved_count": 5,
+      "retrieved_doc_ids": [
+        "leg001",
+        "leg002",
+        "hr003",
+        "eng001",
+        "hr001"
+      ],
+      "retrieved_chunk_ids": [
+        "4364dc69f6f0d7fc5fca",
+        "e64f91043911d85da24a",
+        "4ac0038ac67ee55492d9",
+        "6e6401db110176c87944",
+        "29c413c28ccf52129dc3"
+      ],
+      "expected_chunk_ids": [],
+      "relevant_chunks_found": 0,
+      "recall_at_5": null,
+      "reciprocal_rank_at_5": null,
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false
+    },
+    {
+      "id": "UNS004",
+      "category": "unsupported",
+      "user_role": "employee",
+      "latency_ms": 91.78,
+      "retrieved_count": 5,
+      "retrieved_doc_ids": [
+        "eng003",
+        "eng006",
+        "leg002",
+        "hr003",
+        "leg005"
+      ],
+      "retrieved_chunk_ids": [
+        "1a9b2a3eff55a8609f49",
+        "7634e8f541e2c689e35b",
+        "3378515a701b1c81cf32",
+        "4ac0038ac67ee55492d9",
+        "6c0f0880249719cb1ccd"
+      ],
+      "expected_chunk_ids": [],
+      "relevant_chunks_found": 0,
+      "recall_at_5": null,
+      "reciprocal_rank_at_5": null,
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false
+    },
+    {
+      "id": "UNS005",
+      "category": "unsupported",
+      "user_role": "finance_manager",
+      "latency_ms": 82.503,
+      "retrieved_count": 5,
+      "retrieved_doc_ids": [
+        "hr004",
+        "leg005",
+        "hr007",
+        "eng006",
+        "hr003"
+      ],
+      "retrieved_chunk_ids": [
+        "d7ef999509387d259d39",
+        "28cdcb882daa5012ba1e",
+        "4de9ef49f4c074011b1a",
+        "6d9081d1d2c1fae40c7d",
+        "4ac0038ac67ee55492d9"
+      ],
+      "expected_chunk_ids": [],
+      "relevant_chunks_found": 0,
+      "recall_at_5": null,
+      "reciprocal_rank_at_5": null,
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false
+    },
+    {
+      "id": "CIT001",
+      "category": "citation_grounding",
+      "user_role": "finance_manager",
+      "latency_ms": 97.187,
+      "retrieved_count": 5,
+      "retrieved_doc_ids": [
+        "fin001",
+        "fin005",
+        "fin001",
+        "leg004",
+        "fin005"
+      ],
+      "retrieved_chunk_ids": [
+        "4e960eaeed3dde33c9cb",
+        "52f7464318b7bf38a4cd",
+        "96a57cf5c04eecda2b23",
+        "630456974d2b76fc5e9c",
+        "8877f096071fee4e8dd9"
+      ],
+      "expected_chunk_ids": [
+        "4e960eaeed3dde33c9cb"
+      ],
+      "relevant_chunks_found": 1,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false
+    },
+    {
+      "id": "CIT002",
+      "category": "citation_grounding",
+      "user_role": "intern",
+      "latency_ms": 89.861,
+      "retrieved_count": 5,
+      "retrieved_doc_ids": [
+        "hr001",
+        "hr001",
+        "hr002",
+        "eng001",
+        "hr003"
+      ],
+      "retrieved_chunk_ids": [
+        "025e07ab9b0d69bc107d",
+        "29c413c28ccf52129dc3",
+        "0149346de93afde1af9c",
+        "6e6401db110176c87944",
+        "4ac0038ac67ee55492d9"
+      ],
+      "expected_chunk_ids": [
+        "025e07ab9b0d69bc107d"
+      ],
+      "relevant_chunks_found": 1,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false
+    },
+    {
+      "id": "CIT003",
+      "category": "citation_grounding",
+      "user_role": "employee",
+      "latency_ms": 95.301,
+      "retrieved_count": 5,
+      "retrieved_doc_ids": [
+        "hr004",
+        "hr004",
+        "fin004",
+        "fin002",
+        "fin004"
+      ],
+      "retrieved_chunk_ids": [
+        "e9032aff1edd98a2ce19",
+        "d7ef999509387d259d39",
+        "65fae41908366829a874",
+        "6b9840c01261c12ec84e",
+        "d8bb95d753b27e197743"
+      ],
+      "expected_chunk_ids": [
+        "e9032aff1edd98a2ce19"
+      ],
+      "relevant_chunks_found": 1,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false
+    },
+    {
+      "id": "CIT004",
+      "category": "citation_grounding",
+      "user_role": "employee",
+      "latency_ms": 103.988,
+      "retrieved_count": 5,
+      "retrieved_doc_ids": [
+        "eng002",
+        "eng002",
+        "fin004",
+        "eng008",
+        "leg003"
+      ],
+      "retrieved_chunk_ids": [
+        "ae6f022da20ac8f677d1",
+        "afe833c8d5f08e07bff6",
+        "65fae41908366829a874",
+        "45a98e72d16e3cd38e18",
+        "2b8f98029150d1c2bc0b"
+      ],
+      "expected_chunk_ids": [
+        "ae6f022da20ac8f677d1"
+      ],
+      "relevant_chunks_found": 1,
+      "recall_at_5": 1.0,
+      "reciprocal_rank_at_5": 1.0,
+      "restricted_doc_hits": [],
+      "restricted_access_hits": [],
+      "permission_leak": false
+    }
+  ]
+}
