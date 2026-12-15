@@ -109,3 +109,14 @@ def test_ingestion_errors_file_is_valid_json(tmp_path):
 
     assert isinstance(errors, list)
     assert errors == []
+
+def test_windows_style_manifest_paths_are_normalized():
+    resolved = resolve_source_path(
+        r"data\finance\fin001.md"
+    )
+
+    assert resolved == (
+        ROOT / "data" / "finance" / "fin001.md"
+    ).resolve()
+
+    assert resolved.exists()

@@ -66,7 +66,7 @@ def build_metadata(entry: dict) -> DocumentMetadata:
 
 
 def resolve_source_path(source_path: str) -> Path:
-    path = Path(source_path)
+    path = Path(source_path.replace("\\", "/"))
 
     if path.is_absolute():
         resolved = path.resolve()
